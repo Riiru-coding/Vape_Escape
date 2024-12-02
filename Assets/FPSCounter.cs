@@ -12,6 +12,6 @@ public class FPSDisplay : MonoBehaviour
     void OnGUI()
     {
         int fps = Mathf.CeilToInt(1.0f / deltaTime);
-        GUI.Label(new Rect(10, 10, 100, 20), fps + " FPS");
+        GUI.Label(new Rect(20, 20, 100, 20), fps + " FPS");
     }
 }
