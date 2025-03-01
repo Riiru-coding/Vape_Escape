@@ -504,7 +504,7 @@ MonoBehaviour:
   timeBtwChars: 0.1
   leadingChar: 
   leadingCharBeforeDelay: 0
-  startOnEnable: 0
+  startOnEnable: 1
   clearAtStart: 0
   startOnCollision: 0
   collisionExitOptions: 0
@@ -1808,6 +1808,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1110952234}
   - component: {fileID: 1110952233}
+  - component: {fileID: 1110952235}
   m_Layer: 0
   m_Name: Timeline
   m_TagString: Untagged
@@ -1861,6 +1862,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1110952235
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1110952232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77ead808824405d4ab99a77375cea4b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1119854199
 GameObject:
   m_ObjectHideFlags: 0
@@ -1988,8 +2001,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1159621177}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.000008706331, y: 0.99988997, z: -0.0148347085, w: 0.00000012917009}
-  m_LocalPosition: {x: -3.1, y: 1.18, z: -9.09}
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0.7071068, w: 0}
+  m_LocalPosition: {x: -2.948, y: 0.96, z: -11.649}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2057,7 +2070,7 @@ Camera:
   m_ShutterSpeed: 0.005
   m_Aperture: 16
   m_FocusDistance: 9.999999
-  m_FocalLength: 38.4
+  m_FocalLength: 42.3
   m_BladeCount: 5
   m_Curvature: {x: 2, y: 11}
   m_BarrelClipping: 0.25
@@ -2072,7 +2085,7 @@ Camera:
     height: 1
   near clip plane: 0.099999994
   far clip plane: 999.99994
-  field of view: 34.70805
+  field of view: 31.676
   orthographic: 0
   orthographic size: 0.24
   m_Depth: 0
