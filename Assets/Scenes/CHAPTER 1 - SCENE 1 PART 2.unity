@@ -488,7 +488,7 @@ GameObject:
   - component: {fileID: 408638987}
   - component: {fileID: 408638986}
   m_Layer: 5
-  m_Name: Canvas
+  m_Name: CanvasControls2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1625,13 +1625,15 @@ PlayableDirector:
   m_GameObject: {fileID: 1138296568}
   m_Enabled: 1
   serializedVersion: 3
-  m_PlayableAsset: {fileID: 11400000, guid: 6b055b85bdfc8a14facaf68ba0cdd9b9, type: 2}
+  m_PlayableAsset: {fileID: 11400000, guid: ab4c7ecde90d28d4d9ac5083906dfbf2, type: 2}
   m_InitialState: 1
   m_WrapMode: 2
   m_DirectorUpdateMode: 1
   m_InitialTime: 0
   m_SceneBindings:
   - key: {fileID: -7088840404487852037, guid: 6b055b85bdfc8a14facaf68ba0cdd9b9, type: 2}
+    value: {fileID: 1169772022}
+  - key: {fileID: 5359959704539595148, guid: ab4c7ecde90d28d4d9ac5083906dfbf2, type: 2}
     value: {fileID: 1169772022}
   m_ExposedReferences:
     m_References: []
@@ -1665,7 +1667,7 @@ MonoBehaviour:
   _data:
     _json: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
     _objectReferences:
-    - {fileID: 11400000, guid: 8e04fa3934c2ff0448b86b46c14a558f, type: 2}
+    - {fileID: 11400000, guid: a34e7cc352c58af418ab366cdf3b13d2, type: 2}
 --- !u!114 &1138296572
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3716,7 +3718,7 @@ GameObject:
   - component: {fileID: 1590293164}
   - component: {fileID: 1590293163}
   m_Layer: 5
-  m_Name: Box
+  m_Name: Part2Black
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3993,7 +3995,7 @@ GameObject:
   - component: {fileID: 2082116162}
   - component: {fileID: 2082116165}
   m_Layer: 0
-  m_Name: mc_idle_0
+  m_Name: mc_idle_uniform
   m_TagString: Player1
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4009,7 +4011,7 @@ Animator:
   m_GameObject: {fileID: 2082116157}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: d08b8e3c54f1b0745bd96af9ae5d66b9, type: 2}
+  m_Controller: {fileID: 9100000, guid: eea573dfa281c6b49b89c0334c77787d, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -4065,7 +4067,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: -1881912733, guid: 890dce63d91fd6e4689f036c71ff2ce8, type: 3}
+  m_Sprite: {fileID: -855705572, guid: 7044926e5c645f6428f93f56de9195be, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4133,7 +4135,7 @@ MonoBehaviour:
   _data:
     _json: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
     _objectReferences:
-    - {fileID: 11400000, guid: 0e16e63a8d37967459334edb64d0350c, type: 2}
+    - {fileID: 11400000, guid: 70f6d7dbf20889548847b90615b04417, type: 2}
 --- !u!114 &2082116164
 MonoBehaviour:
   m_ObjectHideFlags: 0
