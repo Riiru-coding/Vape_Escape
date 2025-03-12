@@ -726,7 +726,7 @@ Camera:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 93863248}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 1
   m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
@@ -755,7 +755,7 @@ Camera:
   field of view: 33
   orthographic: 0
   orthographic size: 5
-  m_Depth: 0
+  m_Depth: 1
   m_CullingMask:
     serializedVersion: 2
     m_Bits: 4294967295
@@ -3816,7 +3816,7 @@ PlayableDirector:
   m_GameObject: {fileID: 380319567}
   m_Enabled: 0
   serializedVersion: 3
-  m_PlayableAsset: {fileID: 0}
+  m_PlayableAsset: {fileID: 11400000, guid: 75a80b7a88f25eb4c9a97a5f965d6b28, type: 2}
   m_InitialState: 0
   m_WrapMode: 2
   m_DirectorUpdateMode: 1
@@ -3857,6 +3857,12 @@ PlayableDirector:
   - key: {fileID: -7362482250321998582, guid: f61c35bc618783448a6542dca549ba2b, type: 2}
     value: {fileID: 0}
   - key: {fileID: -72557259659978970, guid: f61c35bc618783448a6542dca549ba2b, type: 2}
+    value: {fileID: 360238827}
+  - key: {fileID: 5109532121897814009, guid: 75a80b7a88f25eb4c9a97a5f965d6b28, type: 2}
+    value: {fileID: 0}
+  - key: {fileID: -7362482250321998582, guid: 75a80b7a88f25eb4c9a97a5f965d6b28, type: 2}
+    value: {fileID: 0}
+  - key: {fileID: -72557259659978970, guid: 75a80b7a88f25eb4c9a97a5f965d6b28, type: 2}
     value: {fileID: 360238827}
   m_ExposedReferences:
     m_References: []
@@ -6167,7 +6173,7 @@ Camera:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 653863233}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 1
   m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
@@ -12144,7 +12150,7 @@ PlayableDirector:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 903987616}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 3
   m_PlayableAsset: {fileID: 11400000, guid: 72c16e6ee792dab48953967a9c9c61e0, type: 2}
   m_InitialState: 1
@@ -12172,6 +12178,8 @@ PlayableDirector:
     value: {fileID: 695694148}
   - key: {fileID: -1075799704357827081, guid: 72c16e6ee792dab48953967a9c9c61e0, type: 2}
     value: {fileID: 279875577}
+  - key: {fileID: -3022684508846978683, guid: 72c16e6ee792dab48953967a9c9c61e0, type: 2}
+    value: {fileID: 653863233}
   m_ExposedReferences:
     m_References: []
 --- !u!4 &903987618
@@ -13220,7 +13228,7 @@ PlayableDirector:
   m_InitialTime: 0
   m_SceneBindings:
   - key: {fileID: -8209340884163537713, guid: 88b042dc1a4003144a5cecfc3d9a16e3, type: 2}
-    value: {fileID: 0}
+    value: {fileID: 1241606067}
   m_ExposedReferences:
     m_References: []
 --- !u!223 &1087694279
@@ -18211,7 +18219,7 @@ Camera:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1697143663}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 1
   m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
@@ -18240,7 +18248,7 @@ Camera:
   field of view: 49
   orthographic: 0
   orthographic size: 5
-  m_Depth: 0
+  m_Depth: 1
   m_CullingMask:
     serializedVersion: 2
     m_Bits: 4294967295
@@ -19604,7 +19612,7 @@ Canvas:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1929962411}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 3
   m_RenderMode: 0
   m_Camera: {fileID: 0}
@@ -19618,7 +19626,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 4
+  m_SortingOrder: 0
   m_TargetDisplay: 0
 --- !u!224 &1929962416
 RectTransform:
