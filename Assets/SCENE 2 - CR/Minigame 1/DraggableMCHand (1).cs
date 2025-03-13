@@ -1,35 +1,50 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
+using System.Collections;
+using System;
 
-public class DraggableMCHand : MonoBehaviour, IDragHandler, IBeginDragHandler, IEndDragHandler
+public class DraggableMCHand : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
 {
     private Vector3 originalPosition;
     public RectTransform AcceptZone;
-    private bool isInAcceptZone = false;
+    public float minX, maxX; // Limits for horizontal movement
+    public float snapBackSpeed = 5f; // Speed of smooth snapping
+    public Action OnAccepted; // Event to trigger when dropped in AcceptZone
 
-    void Start()
+    private void Start()
     {
         originalPosition = transform.position;
     }
 
     public void OnBeginDrag(PointerEventData eventData)
     {
-        // You can add effects like scaling when dragging starts
+        StopAllCoroutines(); // Stop any ongoing snapping
     }
 
     public void OnDrag(PointerEventData eventData)
     {
-        Vector3 newPosition = transform.position;
-        newPosition.x = Input.mousePosition.x; // Allow only horizontal movement
-        transform.position = newPosition;
+        float newX;
+        if (Input.touchCount > 0)
+        {
+            Touch touch = Input.GetTouch(0);
+            newX = touch.position.x;
+        }
+        else
+        {
+            newX = Input.mousePosition.x;
+        }
+        
+        // Clamp position within limits
+        newX = Mathf.Clamp(newX, minX, maxX);
+        transform.position = new Vector3(newX, originalPosition.y, originalPosition.z);
     }
 
     public void OnEndDrag(PointerEventData eventData)
     {
-        if (IsInsideAcceptZone())
+        if (RectTransformUtility.RectangleContainsScreenPoint(AcceptZone, transform.position))
         {
             Debug.Log("MCHand dropped in AcceptZone!");
-            TriggerAcceptZoneEvent();
+            OnAccepted?.Invoke(); // Trigger assigned event
         }
         else
         {
@@ -37,20 +52,9 @@ public class DraggableMCHand : MonoBehaviour, IDragHandler, IBeginDragHandler, I
         }
     }
 
-    private bool IsInsideAcceptZone()
+    private IEnumerator SmoothSnapBack()
     {
-        return RectTransformUtility.RectangleContainsScreenPoint(AcceptZone, transform.position);
-    }
-
-    private void TriggerAcceptZoneEvent()
-    {
-        // You can replace this with an actual event or action
-        Debug.Log("Triggering AcceptZone event");
-    }
-
-    private System.Collections.IEnumerator SmoothSnapBack()
-    {
-        float duration = 0.5f;
+        float duration = 0.5f; // Duration of the snap back
         float elapsedTime = 0f;
         Vector3 startPosition = transform.position;
         while (elapsedTime < duration)
