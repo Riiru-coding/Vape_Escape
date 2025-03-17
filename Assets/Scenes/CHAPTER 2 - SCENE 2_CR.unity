@@ -8604,6 +8604,8 @@ GameObject:
   - component: {fileID: 460955464}
   - component: {fileID: 460955466}
   - component: {fileID: 460955465}
+  - component: {fileID: 460955468}
+  - component: {fileID: 460955467}
   m_Layer: 5
   m_Name: Forma2
   m_TagString: Untagged
@@ -8643,7 +8645,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 0.49019608}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.5254902}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -8668,6 +8670,47 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 460955463}
   m_CullTransparentMesh: 1
+--- !u!95 &460955467
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 460955463}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!320 &460955468
+PlayableDirector:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 460955463}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_PlayableAsset: {fileID: 11400000, guid: ed32af2890a6d934cbf034ba7a77d1ce, type: 2}
+  m_InitialState: 1
+  m_WrapMode: 2
+  m_DirectorUpdateMode: 1
+  m_InitialTime: 0
+  m_SceneBindings:
+  - key: {fileID: -5562269089632386389, guid: ed32af2890a6d934cbf034ba7a77d1ce, type: 2}
+    value: {fileID: 460955467}
+  m_ExposedReferences:
+    m_References: []
 --- !u!1 &463836899
 GameObject:
   m_ObjectHideFlags: 0
@@ -23557,6 +23600,8 @@ GameObject:
   - component: {fileID: 1133618078}
   - component: {fileID: 1133618080}
   - component: {fileID: 1133618079}
+  - component: {fileID: 1133618082}
+  - component: {fileID: 1133618081}
   m_Layer: 5
   m_Name: Acro
   m_TagString: Untagged
@@ -23621,6 +23666,47 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1133618077}
   m_CullTransparentMesh: 1
+--- !u!95 &1133618081
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1133618077}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!320 &1133618082
+PlayableDirector:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1133618077}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_PlayableAsset: {fileID: 11400000, guid: ed32af2890a6d934cbf034ba7a77d1ce, type: 2}
+  m_InitialState: 1
+  m_WrapMode: 2
+  m_DirectorUpdateMode: 1
+  m_InitialTime: 0
+  m_SceneBindings:
+  - key: {fileID: -5562269089632386389, guid: ed32af2890a6d934cbf034ba7a77d1ce, type: 2}
+    value: {fileID: 1133618081}
+  m_ExposedReferences:
+    m_References: []
 --- !u!1 &1170369204
 GameObject:
   m_ObjectHideFlags: 0
@@ -27961,6 +28047,8 @@ GameObject:
   - component: {fileID: 1382705400}
   - component: {fileID: 1382705402}
   - component: {fileID: 1382705401}
+  - component: {fileID: 1382705404}
+  - component: {fileID: 1382705403}
   m_Layer: 5
   m_Name: Dia2
   m_TagString: Untagged
@@ -28025,6 +28113,47 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1382705399}
   m_CullTransparentMesh: 1
+--- !u!95 &1382705403
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1382705399}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!320 &1382705404
+PlayableDirector:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1382705399}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_PlayableAsset: {fileID: 11400000, guid: ed32af2890a6d934cbf034ba7a77d1ce, type: 2}
+  m_InitialState: 1
+  m_WrapMode: 2
+  m_DirectorUpdateMode: 1
+  m_InitialTime: 0
+  m_SceneBindings:
+  - key: {fileID: -5562269089632386389, guid: ed32af2890a6d934cbf034ba7a77d1ce, type: 2}
+    value: {fileID: 1382705403}
+  m_ExposedReferences:
+    m_References: []
 --- !u!1 &1389025419
 GameObject:
   m_ObjectHideFlags: 0
@@ -29333,6 +29462,8 @@ GameObject:
   - component: {fileID: 1469178925}
   - component: {fileID: 1469178927}
   - component: {fileID: 1469178926}
+  - component: {fileID: 1469178929}
+  - component: {fileID: 1469178928}
   m_Layer: 5
   m_Name: Nicotine2
   m_TagString: Untagged
@@ -29397,6 +29528,47 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1469178924}
   m_CullTransparentMesh: 1
+--- !u!95 &1469178928
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1469178924}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!320 &1469178929
+PlayableDirector:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1469178924}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_PlayableAsset: {fileID: 11400000, guid: ed32af2890a6d934cbf034ba7a77d1ce, type: 2}
+  m_InitialState: 1
+  m_WrapMode: 2
+  m_DirectorUpdateMode: 1
+  m_InitialTime: 0
+  m_SceneBindings:
+  - key: {fileID: -5562269089632386389, guid: ed32af2890a6d934cbf034ba7a77d1ce, type: 2}
+    value: {fileID: 1469178928}
+  m_ExposedReferences:
+    m_References: []
 --- !u!1 &1469908094
 GameObject:
   m_ObjectHideFlags: 0
@@ -30959,6 +31131,8 @@ GameObject:
   - component: {fileID: 1584476250}
   - component: {fileID: 1584476252}
   - component: {fileID: 1584476251}
+  - component: {fileID: 1584476254}
+  - component: {fileID: 1584476253}
   m_Layer: 5
   m_Name: Ace2
   m_TagString: Untagged
@@ -31023,6 +31197,47 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1584476249}
   m_CullTransparentMesh: 1
+--- !u!95 &1584476253
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1584476249}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!320 &1584476254
+PlayableDirector:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1584476249}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_PlayableAsset: {fileID: 11400000, guid: ed32af2890a6d934cbf034ba7a77d1ce, type: 2}
+  m_InitialState: 1
+  m_WrapMode: 2
+  m_DirectorUpdateMode: 1
+  m_InitialTime: 0
+  m_SceneBindings:
+  - key: {fileID: -5562269089632386389, guid: ed32af2890a6d934cbf034ba7a77d1ce, type: 2}
+    value: {fileID: 1584476253}
+  m_ExposedReferences:
+    m_References: []
 --- !u!1 &1596633379
 GameObject:
   m_ObjectHideFlags: 0
