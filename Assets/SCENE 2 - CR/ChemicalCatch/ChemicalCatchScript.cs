@@ -43,31 +43,36 @@ public class DragImage : MonoBehaviour, IPointerDownHandler, IDragHandler, IEndD
         canvasGroup.blocksRaycasts = true;
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    private void Update()
     {
-        Debug.Log("Collision detected with: " + other.gameObject.name);
-
-        if (other.CompareTag("Formaldehyde"))
+        foreach (GameObject dropItem in GameObject.FindGameObjectsWithTag("DropItem"))
         {
-            Debug.Log("Formaldehyde caught!");
+            RectTransform dropItemRect = dropItem.GetComponent<RectTransform>();
+            if (dropItemRect != null && RectTransformUtility.RectangleContainsScreenPoint(rectTransform, dropItemRect.position, null))
+            {
+                Debug.Log(dropItem.name + " caught!");
+                
+                switch (dropItem.name)
+                {
+                    case "Formaldehyde":
+                        Debug.Log("Formaldehyde caught!");
+                        break;
+                    case "Acrolein":
+                        Debug.Log("Acrolein caught!");
+                        break;
+                    case "Acetaldehyde":
+                        Debug.Log("Acetaldehyde caught!");
+                        break;
+                    case "Diacetyl":
+                        Debug.Log("Diacetyl caught!");
+                        break;
+                    case "Nicotine":
+                        Debug.Log("Nicotine caught!");
+                        break;
+                }
+                
+                Destroy(dropItem);
+            }
         }
-        else if (other.CompareTag("Acrolein"))
-        {
-            Debug.Log("Acrolein caught!");
-        }
-        else if (other.CompareTag("Acetaldehyde"))
-        {
-            Debug.Log("Acetaldehyde caught!");
-        }
-        else if (other.CompareTag("Diacetyl"))
-        {
-            Debug.Log("Diacetyl caught!");
-        }
-        else if (other.CompareTag("Nicotine"))
-        {
-            Debug.Log("Nicotine caught!");
-        }
-
-        Destroy(other.gameObject);
     }
 }
