@@ -8643,7 +8643,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.49019608}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -17711,7 +17711,7 @@ Camera:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 704587426}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 2
   m_ClearFlags: 4
   m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
@@ -23596,7 +23596,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.49019608}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -28000,7 +28000,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.49019608}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -28949,17 +28949,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8d51e9ba6063bd7498759fbbf7d42896, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  dropPrefabs:
-  - {fileID: 6648173544520105476, guid: 2f528de0c746fc14a80f844a39802763, type: 3}
+  itemsToSpawn:
   - {fileID: 6195386704300712673, guid: c829438bb8808eb46954464dc404222e, type: 3}
   - {fileID: 3803899674017747066, guid: af55ee1171a7f6a468a9a53507ebcd03, type: 3}
   - {fileID: 5382907673279081270, guid: 1f374cb3b6af2ae4b9ad6aaf5fe19930, type: 3}
+  - {fileID: 6648173544520105476, guid: 2f528de0c746fc14a80f844a39802763, type: 3}
   - {fileID: 3625088586030772097, guid: a851885c52e377341bff15419fd44c67, type: 3}
-  canvasRect: {fileID: 904033209}
-  minX: 1125.9
-  maxX: 1913
-  spawnY: 1614
+  canvasTransform: {fileID: 904033209}
   spawnInterval: 3
+  minX: 955.9
+  maxX: 26.3
+  spawnY: 1211.2
 --- !u!1 &1443958065
 GameObject:
   m_ObjectHideFlags: 0
@@ -29372,7 +29372,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.49019608}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -30998,7 +30998,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.49019608}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -32554,6 +32554,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   minX: 52.45
   maxX: 844.2
+  spawner: {fileID: 1442070878}
 --- !u!50 &1695210648
 Rigidbody2D:
   serializedVersion: 5

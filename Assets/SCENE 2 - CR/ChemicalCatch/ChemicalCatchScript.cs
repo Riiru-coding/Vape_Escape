@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
@@ -10,6 +11,7 @@ public class DragImage : MonoBehaviour, IPointerDownHandler, IDragHandler, IEndD
 
     public float minX;
     public float maxX;
+    public Spawner spawner; // Reference to Spawner script
 
     private void Awake()
     {
@@ -51,6 +53,11 @@ public class DragImage : MonoBehaviour, IPointerDownHandler, IDragHandler, IEndD
             if (dropItemRect != null && RectTransformUtility.RectangleContainsScreenPoint(rectTransform, dropItemRect.position, null))
             {
                 Debug.Log(dropItem.name + " caught!");
+                
+                if (spawner != null)
+                {
+                    spawner.MarkItemAsCaught(dropItem.name); // Notify the Spawner
+                }
                 
                 switch (dropItem.name)
                 {
