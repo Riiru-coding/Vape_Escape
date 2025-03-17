@@ -9,22 +9,32 @@ public class DragImage : MonoBehaviour, IPointerDownHandler, IDragHandler, IEndD
     private RectTransform rectTransform;
     private Canvas canvas;
     private CanvasGroup canvasGroup;
+    private Vector2 storedPosition;
 
     public float minX;
     public float maxX;
     public Spawner spawner; // Reference to Spawner script
     public GameObject eventReceiver; // GameObject with the Script Machine
 
+    public void ResetPosition()
+    {   
+    rectTransform.localPosition = storedPosition; // Restore local position
+    Debug.Log("Hand-playable position restored after enabling canvas.");
+    }
+
     private void Awake()
     {
         rectTransform = GetComponent<RectTransform>();
         canvas = GetComponentInParent<Canvas>();
         canvasGroup = GetComponent<CanvasGroup>();
+
+        storedPosition = rectTransform.localPosition; // Store local position
+        
     }
 
     public void OnPointerDown(PointerEventData eventData)
     {
-        canvasGroup.alpha = 0.7f;
+        canvasGroup.alpha = 1f;
         canvasGroup.blocksRaycasts = false;
     }
 

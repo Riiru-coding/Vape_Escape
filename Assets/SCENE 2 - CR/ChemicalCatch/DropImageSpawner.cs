@@ -1,20 +1,38 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.VisualScripting; // Required for Visual Scripting
 
 public class Spawner : MonoBehaviour
 {
-    public GameObject[] itemsToSpawn; // Array of UI prefabs (Formaldehyde, Acrolein, etc.)
-    public RectTransform canvasTransform; // Reference to the Canvas
+    public GameObject[] itemsToSpawn;
+    public RectTransform canvasTransform;
     public float spawnInterval = 2f;
-    public float minX = 100f; // Minimum X (Canvas space)
-    public float maxX = 500f; // Maximum X (Canvas space)
-    public float spawnY = 600f; // Fixed Y (Canvas space)
+    public float minX = 100f;
+    public float maxX = 500f;
+    public float spawnY = 600f;
 
-    private HashSet<string> caughtItems = new HashSet<string>(); // Track caught items
+    private HashSet<string> caughtItems = new HashSet<string>();
+    private bool isSpawning = false; // Controls spawning
+    public GameObject eventReceiver; // Object with Visual Scripting
 
     private void Start()
     {
-        InvokeRepeating("SpawnItem", 0f, spawnInterval);
+        // Don't start spawning automatically
+    }
+
+    public void StartSpawning()
+    {
+        if (!isSpawning)
+        {
+            isSpawning = true;
+            InvokeRepeating("SpawnItem", 0f, spawnInterval);
+        }
+    }
+
+    public void StopSpawning()
+    {
+        isSpawning = false;
+        CancelInvoke("SpawnItem");
     }
 
     public void MarkItemAsCaught(string itemName)
@@ -23,17 +41,32 @@ public class Spawner : MonoBehaviour
         {
             caughtItems.Add(itemName);
             Debug.Log(itemName + " caught! It will no longer spawn.");
+
+            // Check if all items are caught
+            if (caughtItems.Count == itemsToSpawn.Length)
+            {
+                Debug.Log("All chemicals caught! Triggering event.");
+
+                // **Trigger the custom event**
+                if (eventReceiver != null)
+                {
+                    CustomEvent.Trigger(eventReceiver, "allchemicalscaught");
+                }
+
+                StopSpawning();
+            }
         }
     }
 
     private void SpawnItem()
     {
+        if (!isSpawning) return;
+
         List<GameObject> availableItems = new List<GameObject>();
 
-        // Only add items that have NOT been caught
         foreach (GameObject item in itemsToSpawn)
         {
-            if (!caughtItems.Contains(item.name)) // Exact match to prefab name
+            if (!caughtItems.Contains(item.name))
             {
                 availableItems.Add(item);
             }
@@ -42,17 +75,18 @@ public class Spawner : MonoBehaviour
         if (availableItems.Count > 0)
         {
             GameObject selectedItem = availableItems[Random.Range(0, availableItems.Count)];
-            float randomX = Random.Range(minX, maxX); // Random X within Canvas space
-            Vector3 spawnPosition = new Vector3(randomX, spawnY, 0f); // Set spawn position
+            float randomX = Random.Range(minX, maxX);
+            Vector3 spawnPosition = new Vector3(randomX, spawnY, 0f);
 
             GameObject newItem = Instantiate(selectedItem, canvasTransform);
-            newItem.name = selectedItem.name; // Ensure the name is set correctly (removes "(Clone)")
-            newItem.GetComponent<RectTransform>().anchoredPosition = spawnPosition; // Set position within Canvas
+            newItem.transform.SetAsLastSibling();
+            newItem.name = selectedItem.name;
+            newItem.GetComponent<RectTransform>().anchoredPosition = spawnPosition;
         }
         else
         {
             Debug.Log("All items caught! Stopping spawn.");
-            CancelInvoke("SpawnItem"); // Stop spawning when all items are caught
+            StopSpawning();
         }
     }
 }
