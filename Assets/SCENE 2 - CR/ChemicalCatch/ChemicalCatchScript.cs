@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+using Unity.VisualScripting; // Required for Bolt/Visual Scripting
 
 public class DragImage : MonoBehaviour, IPointerDownHandler, IDragHandler, IEndDragHandler
 {
@@ -12,6 +13,7 @@ public class DragImage : MonoBehaviour, IPointerDownHandler, IDragHandler, IEndD
     public float minX;
     public float maxX;
     public Spawner spawner; // Reference to Spawner script
+    public GameObject eventReceiver; // GameObject with the Script Machine
 
     private void Awake()
     {
@@ -22,14 +24,12 @@ public class DragImage : MonoBehaviour, IPointerDownHandler, IDragHandler, IEndD
 
     public void OnPointerDown(PointerEventData eventData)
     {
-        // Makes sure the object is draggable
         canvasGroup.alpha = 0.7f;
         canvasGroup.blocksRaycasts = false;
     }
 
     public void OnDrag(PointerEventData eventData)
     {
-        // Moves the object only horizontally with touch/mouse drag
         if (canvas != null)
         {
             Vector2 newPosition = rectTransform.anchoredPosition + new Vector2(eventData.delta.x / canvas.scaleFactor, 0);
@@ -40,7 +40,6 @@ public class DragImage : MonoBehaviour, IPointerDownHandler, IDragHandler, IEndD
 
     public void OnEndDrag(PointerEventData eventData)
     {
-        // Restore transparency and raycasting when drag ends
         canvasGroup.alpha = 1f;
         canvasGroup.blocksRaycasts = true;
     }
@@ -53,31 +52,43 @@ public class DragImage : MonoBehaviour, IPointerDownHandler, IDragHandler, IEndD
             if (dropItemRect != null && RectTransformUtility.RectangleContainsScreenPoint(rectTransform, dropItemRect.position, null))
             {
                 Debug.Log(dropItem.name + " caught!");
-                
+
                 if (spawner != null)
                 {
-                    spawner.MarkItemAsCaught(dropItem.name); // Notify the Spawner
+                    spawner.MarkItemAsCaught(dropItem.name);
                 }
-                
-                switch (dropItem.name)
+
+                // **Trigger the corresponding event in the Script Machine**
+                if (eventReceiver != null)
                 {
-                    case "Formaldehyde":
-                        Debug.Log("Formaldehyde caught!");
-                        break;
-                    case "Acrolein":
-                        Debug.Log("Acrolein caught!");
-                        break;
-                    case "Acetaldehyde":
-                        Debug.Log("Acetaldehyde caught!");
-                        break;
-                    case "Diacetyl":
-                        Debug.Log("Diacetyl caught!");
-                        break;
-                    case "Nicotine":
-                        Debug.Log("Nicotine caught!");
-                        break;
+                    string eventName = "";
+
+                    switch (dropItem.name)
+                    {
+                        case "Formaldehyde":
+                            eventName = "OnFormaldehydeCaught";
+                            break;
+                        case "Acrolein":
+                            eventName = "OnAcroleinCaught";
+                            break;
+                        case "Acetaldehyde":
+                            eventName = "OnAcetaldehydeCaught";
+                            break;
+                        case "Diacetyl":
+                            eventName = "OnDiacetylCaught";
+                            break;
+                        case "Nicotine":
+                            eventName = "OnNicotineCaught";
+                            break;
+                    }
+
+                    if (!string.IsNullOrEmpty(eventName))
+                    {
+                        CustomEvent.Trigger(eventReceiver, eventName);
+                        Debug.Log("Event Triggered: " + eventName);
+                    }
                 }
-                
+
                 Destroy(dropItem);
             }
         }
