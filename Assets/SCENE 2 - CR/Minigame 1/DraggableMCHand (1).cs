@@ -6,7 +6,7 @@ using Unity.VisualScripting;
 
 public class DraggableMCHand : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
 {
-    private Vector3 originalPosition;
+    private Vector3 originalLocalPosition;
     public RectTransform AcceptZone;
     public RectTransform RejectZone;
     public float minX, maxX; // Limits for horizontal movement
@@ -15,9 +15,9 @@ public class DraggableMCHand : MonoBehaviour, IBeginDragHandler, IDragHandler, I
     public Action OnRejected; // Event to trigger when dropped in RejectZone
     public GameObject EventScript; // Reference to the GameObject holding the Visual Scripting graph
 
-    private void Start()
+    private void OnEnable()
     {
-        originalPosition = transform.position;
+        originalLocalPosition = transform.localPosition; // Store local position when the canvas is enabled
     }
 
     public void OnBeginDrag(PointerEventData eventData)
@@ -38,9 +38,13 @@ public class DraggableMCHand : MonoBehaviour, IBeginDragHandler, IDragHandler, I
             newX = Input.mousePosition.x;
         }
         
+        // Convert world position to local position
+        Vector3 worldPosition = new Vector3(newX, originalLocalPosition.y, originalLocalPosition.z);
+        Vector3 localPosition = transform.parent.InverseTransformPoint(worldPosition);
+
         // Clamp position within limits
-        newX = Mathf.Clamp(newX, minX, maxX);
-        transform.position = new Vector3(newX, originalPosition.y, originalPosition.z);
+        localPosition.x = Mathf.Clamp(localPosition.x, minX, maxX);
+        transform.localPosition = new Vector3(localPosition.x, originalLocalPosition.y, originalLocalPosition.z);
     }
 
     public void OnEndDrag(PointerEventData eventData)
@@ -83,13 +87,13 @@ public class DraggableMCHand : MonoBehaviour, IBeginDragHandler, IDragHandler, I
     {
         float duration = 0.5f; // Duration of the snap back
         float elapsedTime = 0f;
-        Vector3 startPosition = transform.position;
+        Vector3 startPosition = transform.localPosition;
         while (elapsedTime < duration)
         {
-            transform.position = Vector3.Lerp(startPosition, originalPosition, elapsedTime / duration);
+            transform.localPosition = Vector3.Lerp(startPosition, originalLocalPosition, elapsedTime / duration);
             elapsedTime += Time.deltaTime;
             yield return null;
         }
-        transform.position = originalPosition;
+        transform.localPosition = originalLocalPosition;
     }
 }
