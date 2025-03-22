@@ -2366,6 +2366,7 @@ GameObject:
   - component: {fileID: 1890871701}
   - component: {fileID: 1890871700}
   - component: {fileID: 1890871699}
+  - component: {fileID: 1890871703}
   - component: {fileID: 1890871702}
   m_Layer: 0
   m_Name: 0_Claire_idle_0
@@ -2479,8 +2480,24 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   target: {fileID: 882032751}
-  followSpeed: 3
-  xOffset: -0.15
+  followSpeed: 5
+  xOffset: 0.16
+  stopDistance: 0.25
+--- !u!114 &1890871703
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1890871698}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _data:
+    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[],"$version":"A"},"$version":"A"}}'
+    _objectReferences: []
 --- !u!1 &1902030873
 GameObject:
   m_ObjectHideFlags: 0
