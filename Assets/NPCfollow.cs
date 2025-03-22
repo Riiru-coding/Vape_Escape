@@ -9,13 +9,10 @@ public class NPCFollow : MonoBehaviour
 
     private Animator animator;
     private bool isWaiting = false;
-    private bool hasFlipped = false;
-    private float lastPlayerX;
 
     void Start()
     {
         animator = GetComponent<Animator>();
-        lastPlayerX = target.position.x;
     }
 
     void Update()
@@ -27,8 +24,8 @@ public class NPCFollow : MonoBehaviour
             float direction = playerFacingRight ? -1 : 1;
             Vector3 targetPosition = new Vector3(target.position.x + (xOffset * direction), transform.position.y, transform.position.z);
 
-            // Check if player is moving
-            bool isPlayerMoving = Mathf.Abs(target.position.x - lastPlayerX) > 0.01f;
+            // Check if player is moving using position change instead of Rigidbody
+            bool isPlayerMoving = Mathf.Abs(target.position.x - transform.position.x) > 0.01f;
             bool hasPlayerPassed = Mathf.Abs(distanceToPlayer) > stopDistance + xOffset;
 
             if (isWaiting)
@@ -37,7 +34,6 @@ public class NPCFollow : MonoBehaviour
                 if (hasPlayerPassed)
                 {
                     isWaiting = false; // Resume following
-                    hasFlipped = false; // Allow flipping again
                 }
             }
             else
@@ -52,15 +48,6 @@ public class NPCFollow : MonoBehaviour
                     animator.Play(isPlayerMoving ? "claire_walking" : "claire_idle");
                 }
             }
-
-            // Flip NPC only when the player has completely passed and it hasn't flipped yet
-            if (!hasFlipped && hasPlayerPassed)
-            {
-                transform.localScale = new Vector3(playerFacingRight ? -1 : 1, transform.localScale.y, transform.localScale.z);
-                hasFlipped = true;
-            }
-
-            lastPlayerX = target.position.x;
         }
     }
 }
