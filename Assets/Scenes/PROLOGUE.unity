@@ -377,6 +377,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1b501d58700a2314ab4515291feae682, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  targetFrameRate: 50
 --- !u!4 &69002205
 Transform:
   m_ObjectHideFlags: 0
@@ -3234,6 +3235,7 @@ Transform:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 69002205}
   - {fileID: 1110952234}
   - {fileID: 543529140}
   - {fileID: 1119854201}
@@ -3253,4 +3255,3 @@ SceneRoots:
   - {fileID: 1229082733}
   - {fileID: 1506819206}
   - {fileID: 1100680767}
-  - {fileID: 69002205}
