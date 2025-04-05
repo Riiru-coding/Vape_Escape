@@ -18947,7 +18947,6 @@ GameObject:
   - component: {fileID: 817222384}
   - component: {fileID: 817222383}
   - component: {fileID: 817222382}
-  - component: {fileID: 817222381}
   m_Layer: 0
   m_Name: SOUND
   m_TagString: Untagged
@@ -18955,20 +18954,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &817222381
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 817222380}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3b0f4388248b55f4c95ff434f7dddadb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  clip: {fileID: 0}
-  fadeDuration: 3
 --- !u!114 &817222382
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -18981,7 +18966,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3b0f4388248b55f4c95ff434f7dddadb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clip: {fileID: 8300000, guid: e6a575cfdf490e2498cf942c0a3815bb, type: 3}
+  clip: {fileID: 8300000, guid: c07617336cc7c9948b0774fce6038a46, type: 3}
   fadeDuration: 3
 --- !u!82 &817222383
 AudioSource:
@@ -19090,8 +19075,8 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: e6a575cfdf490e2498cf942c0a3815bb, type: 3}
-  m_Resource: {fileID: 8300000, guid: e6a575cfdf490e2498cf942c0a3815bb, type: 3}
+  m_audioClip: {fileID: 8300000, guid: c07617336cc7c9948b0774fce6038a46, type: 3}
+  m_Resource: {fileID: 8300000, guid: c07617336cc7c9948b0774fce6038a46, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
