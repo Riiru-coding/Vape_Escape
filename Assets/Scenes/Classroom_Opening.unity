@@ -2988,7 +2988,6 @@ GameObject:
   m_Component:
   - component: {fileID: 268595174}
   - component: {fileID: 268595173}
-  - component: {fileID: 268595172}
   - component: {fileID: 268595171}
   m_Layer: 0
   m_Name: Cut4
@@ -3041,14 +3040,6 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
---- !u!81 &268595172
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 268595170}
-  m_Enabled: 1
 --- !u!20 &268595173
 Camera:
   m_ObjectHideFlags: 0
@@ -4466,7 +4457,6 @@ GameObject:
   m_Component:
   - component: {fileID: 604410635}
   - component: {fileID: 604410634}
-  - component: {fileID: 604410633}
   - component: {fileID: 604410632}
   m_Layer: 0
   m_Name: Cut3
@@ -4519,14 +4509,6 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
---- !u!81 &604410633
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 604410631}
-  m_Enabled: 1
 --- !u!20 &604410634
 Camera:
   m_ObjectHideFlags: 0
@@ -4705,7 +4687,6 @@ GameObject:
   m_Component:
   - component: {fileID: 641662169}
   - component: {fileID: 641662168}
-  - component: {fileID: 641662167}
   - component: {fileID: 641662166}
   m_Layer: 5
   m_Name: Cut5
@@ -4758,14 +4739,6 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
---- !u!81 &641662167
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 641662165}
-  m_Enabled: 0
 --- !u!20 &641662168
 Camera:
   m_ObjectHideFlags: 0
@@ -5128,11 +5101,11 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: 872672cebf23f434ead6162992e9b67a, type: 3}
   m_Resource: {fileID: 8300000, guid: 872672cebf23f434ead6162992e9b67a, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 1
-  Mute: 0
+  Mute: 1
   Spatialize: 0
   SpatializePostEffects: 0
   Priority: 128
@@ -6394,8 +6367,8 @@ GameObject:
   m_Component:
   - component: {fileID: 966982029}
   - component: {fileID: 966982028}
-  - component: {fileID: 966982027}
   - component: {fileID: 966982026}
+  - component: {fileID: 966982030}
   m_Layer: 5
   m_Name: Cut6
   m_TagString: Untagged
@@ -6447,14 +6420,6 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
---- !u!81 &966982027
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 966982025}
-  m_Enabled: 0
 --- !u!20 &966982028
 Camera:
   m_ObjectHideFlags: 0
@@ -6521,6 +6486,14 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 2.407, y: -90, z: 0}
+--- !u!81 &966982030
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 966982025}
+  m_Enabled: 1
 --- !u!1 &985159489
 GameObject:
   m_ObjectHideFlags: 0
@@ -7510,7 +7483,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1212276000}
   - component: {fileID: 1212275999}
-  - component: {fileID: 1212275998}
   - component: {fileID: 1212275997}
   m_Layer: 0
   m_Name: Cut2
@@ -7563,14 +7535,6 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
---- !u!81 &1212275998
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1212275996}
-  m_Enabled: 1
 --- !u!20 &1212275999
 Camera:
   m_ObjectHideFlags: 0
@@ -8226,7 +8190,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1266945594}
   - component: {fileID: 1266945593}
-  - component: {fileID: 1266945592}
   - component: {fileID: 1266945591}
   m_Layer: 0
   m_Name: Cut1cam
@@ -8279,14 +8242,6 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
---- !u!81 &1266945592
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1266945590}
-  m_Enabled: 1
 --- !u!20 &1266945593
 Camera:
   m_ObjectHideFlags: 0
@@ -10295,7 +10250,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1562297278}
   - component: {fileID: 1562297277}
-  - component: {fileID: 1562297276}
   - component: {fileID: 1562297275}
   m_Layer: 0
   m_Name: Cut3.2
@@ -10348,14 +10302,6 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
---- !u!81 &1562297276
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1562297274}
-  m_Enabled: 1
 --- !u!20 &1562297277
 Camera:
   m_ObjectHideFlags: 0

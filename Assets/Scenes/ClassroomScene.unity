@@ -1969,6 +1969,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 65702495048144492, guid: c21d2e1eb3266424ebaf45f6ce0acacf, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1326829526}
+    - targetCorrespondingSourceObject: {fileID: 65702495048144492, guid: c21d2e1eb3266424ebaf45f6ce0acacf, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1326829527}
     - targetCorrespondingSourceObject: {fileID: -516098083770646512, guid: c21d2e1eb3266424ebaf45f6ce0acacf, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1698060497}
@@ -6382,6 +6385,14 @@ MonoBehaviour:
   blendDistance: 0
   weight: 1
   sharedProfile: {fileID: 11400000, guid: a4678cb58a3f0f04291cf3e4cb240100, type: 2}
+--- !u!81 &1326829527
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1326829519}
+  m_Enabled: 1
 --- !u!1 &1364861501
 GameObject:
   m_ObjectHideFlags: 0
@@ -7088,7 +7099,7 @@ AudioSource:
   m_Volume: 1
   m_Pitch: 1
   Loop: 1
-  Mute: 0
+  Mute: 1
   Spatialize: 0
   SpatializePostEffects: 0
   Priority: 128
