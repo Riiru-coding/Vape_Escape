@@ -1890,6 +1890,8 @@ PlayableDirector:
     value: {fileID: 132950659}
   - key: {fileID: -1746628554832556695, guid: 0b221c2c70c6fdc4d834022ccf650ffd, type: 2}
     value: {fileID: 132950664}
+  - key: {fileID: 6456779192995872533, guid: 0b221c2c70c6fdc4d834022ccf650ffd, type: 2}
+    value: {fileID: 0}
   m_ExposedReferences:
     m_References: []
 --- !u!4 &1110952234
@@ -2031,6 +2033,7 @@ GameObject:
   - component: {fileID: 1159621181}
   - component: {fileID: 1159621183}
   - component: {fileID: 1159621184}
+  - component: {fileID: 1159621185}
   m_Layer: 0
   m_Name: Camera1
   m_TagString: Untagged
@@ -2197,6 +2200,14 @@ MonoBehaviour:
   blendDistance: 0
   weight: 1
   sharedProfile: {fileID: 11400000, guid: 037b0935a8d3ce64ebba33779a198c43, type: 2}
+--- !u!81 &1159621185
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1159621177}
+  m_Enabled: 1
 --- !u!1 &1209934987
 GameObject:
   m_ObjectHideFlags: 0

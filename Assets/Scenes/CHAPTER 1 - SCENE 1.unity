@@ -1505,7 +1505,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 201326592
+    rgba: 4278190080
   m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -3431,6 +3431,7 @@ GameObject:
   - component: {fileID: 1086571433}
   - component: {fileID: 1086571432}
   - component: {fileID: 1086571431}
+  - component: {fileID: 1086571438}
   m_Layer: 0
   m_Name: Camera
   m_TagString: Untagged
@@ -3597,6 +3598,14 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!81 &1086571438
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1086571430}
+  m_Enabled: 1
 --- !u!1 &1106206419
 GameObject:
   m_ObjectHideFlags: 0
