@@ -2,7 +2,12 @@ using UnityEngine;
 
 public class FootstepSound : MonoBehaviour
 {
+    [Header("Audio Settings")]
     public AudioSource footstepAudio;
+
+    [Header("Animator Settings")]
+    public string walkingStateName = "Walking"; // customizable via Inspector
+
     private Animator animator;
 
     void Start()
@@ -14,7 +19,8 @@ public class FootstepSound : MonoBehaviour
 
     void Update()
     {
-        bool isWalking = animator.GetCurrentAnimatorStateInfo(0).IsName("mc_walk_unif");
+        // Check if the current animator state is the walking state
+        bool isWalking = animator.GetCurrentAnimatorStateInfo(0).IsName(walkingStateName);
 
         if (isWalking && !footstepAudio.isPlaying)
         {
