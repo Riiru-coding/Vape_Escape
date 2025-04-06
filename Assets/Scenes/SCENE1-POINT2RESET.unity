@@ -5452,6 +5452,8 @@ PlayableDirector:
     value: {fileID: 1616448077}
   - key: {fileID: 6954872683568626477, guid: 13cafcc62fabf5a4a91fc3f18f535871, type: 2}
     value: {fileID: 1535524939}
+  - key: {fileID: 6489335417700769808, guid: 13cafcc62fabf5a4a91fc3f18f535871, type: 2}
+    value: {fileID: 432982885}
   m_ExposedReferences:
     m_References: []
 --- !u!1 &172250784
@@ -8745,7 +8747,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
+    rgba: 0
   m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -11481,7 +11483,7 @@ PlayableDirector:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 436658725}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 3
   m_PlayableAsset: {fileID: 11400000, guid: 97c63bfa3ad9f2045a52ee6de99a18b4, type: 2}
   m_InitialState: 1
@@ -11495,6 +11497,8 @@ PlayableDirector:
     value: {fileID: 521043100}
   - key: {fileID: -4446837372832952808, guid: 97c63bfa3ad9f2045a52ee6de99a18b4, type: 2}
     value: {fileID: 293820128}
+  - key: {fileID: 2554717189798125526, guid: 97c63bfa3ad9f2045a52ee6de99a18b4, type: 2}
+    value: {fileID: 1502415695}
   m_ExposedReferences:
     m_References: []
 --- !u!1 &438258719
@@ -25171,6 +25175,7 @@ GameObject:
   - component: {fileID: 1086571433}
   - component: {fileID: 1086571432}
   - component: {fileID: 1086571431}
+  - component: {fileID: 1086571438}
   m_Layer: 0
   m_Name: Camera
   m_TagString: Untagged
@@ -25337,6 +25342,14 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!81 &1086571438
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1086571430}
+  m_Enabled: 1
 --- !u!1 &1090995521
 GameObject:
   m_ObjectHideFlags: 0
@@ -28185,6 +28198,8 @@ PlayableDirector:
     value: {fileID: 147979579}
   - key: {fileID: -72557259659978970, guid: ee67a80df9b4b0d4d9aba99e7d37f6a7, type: 2}
     value: {fileID: 311154191}
+  - key: {fileID: -5152116803949869416, guid: ee67a80df9b4b0d4d9aba99e7d37f6a7, type: 2}
+    value: {fileID: 1391042988}
   m_ExposedReferences:
     m_References: []
 --- !u!114 &1197685689
@@ -45332,7 +45347,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: d9095fda6535501468ba79cc848f31a8, type: 3}
+  m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: d9095fda6535501468ba79cc848f31a8, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
@@ -47012,6 +47027,8 @@ PlayableDirector:
     value: {fileID: 787454856}
   - key: {fileID: 6954872683568626477, guid: 13cafcc62fabf5a4a91fc3f18f535871, type: 2}
     value: {fileID: 163905111}
+  - key: {fileID: 6489335417700769808, guid: 13cafcc62fabf5a4a91fc3f18f535871, type: 2}
+    value: {fileID: 981569769}
   m_ExposedReferences:
     m_References: []
 --- !u!1 &1992617484

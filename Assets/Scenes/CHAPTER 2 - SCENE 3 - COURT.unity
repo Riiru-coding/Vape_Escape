@@ -3177,38 +3177,6 @@ Transform:
   - {fileID: 358259010}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &106066102
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 106066103}
-  m_Layer: 0
-  m_Name: Extras
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &106066103
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 106066102}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.699548, y: -5.722549, z: -29.454515}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 130591674}
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &113577895
 GameObject:
   m_ObjectHideFlags: 0
@@ -3977,11 +3945,11 @@ Transform:
   m_GameObject: {fileID: 130591673}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.569, y: 6.0494947, z: 15.601}
+  m_LocalPosition: {x: 3.268548, y: 0.32694578, z: -13.853516}
   m_LocalScale: {x: -1.21, y: 1.21, z: 1.21}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 106066103}
+  m_Father: {fileID: 1523419480}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!95 &130591675
 Animator:
@@ -6289,7 +6257,7 @@ MonoBehaviour:
   clearAtStart: 0
   startOnCollision: 0
   collisionExitOptions: 0
-  typingAudio: {fileID: 0}
+  typingAudio: {fileID: 276921566}
 --- !u!114 &225260103
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7490,7 +7458,7 @@ AudioSource:
   m_Volume: 1
   m_Pitch: 1
   Loop: 1
-  Mute: 0
+  Mute: 1
   Spatialize: 0
   SpatializePostEffects: 0
   Priority: 128
@@ -13236,7 +13204,7 @@ MonoBehaviour:
   clearAtStart: 0
   startOnCollision: 0
   collisionExitOptions: 0
-  typingAudio: {fileID: 0}
+  typingAudio: {fileID: 276921566}
 --- !u!114 &522740693
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28591,7 +28559,7 @@ MonoBehaviour:
   clearAtStart: 0
   startOnCollision: 0
   collisionExitOptions: 0
-  typingAudio: {fileID: 0}
+  typingAudio: {fileID: 276921566}
 --- !u!114 &1255627627
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30690,7 +30658,7 @@ MonoBehaviour:
   clearAtStart: 0
   startOnCollision: 0
   collisionExitOptions: 0
-  typingAudio: {fileID: 0}
+  typingAudio: {fileID: 276921566}
 --- !u!114 &1377648921
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -33546,6 +33514,7 @@ Transform:
   - {fileID: 1133624175}
   - {fileID: 1490226321}
   - {fileID: 495882922}
+  - {fileID: 130591674}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1531111613
@@ -36707,7 +36676,7 @@ MonoBehaviour:
   clearAtStart: 0
   startOnCollision: 0
   collisionExitOptions: 0
-  typingAudio: {fileID: 0}
+  typingAudio: {fileID: 276921566}
 --- !u!114 &1624976529
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -43335,6 +43304,7 @@ GameObject:
   - component: {fileID: 1910278208}
   - component: {fileID: 1910278207}
   - component: {fileID: 1910278211}
+  - component: {fileID: 1910278212}
   m_Layer: 0
   m_Name: Camera
   m_TagString: Untagged
@@ -43501,6 +43471,14 @@ MonoBehaviour:
       m_PostInfinity: 2
       m_RotationOrder: 4
   CustomBlends: {fileID: 0}
+--- !u!81 &1910278212
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1910278205}
+  m_Enabled: 1
 --- !u!1 &1920731905
 GameObject:
   m_ObjectHideFlags: 0
@@ -48534,7 +48512,6 @@ SceneRoots:
   - {fileID: 1554439257}
   - {fileID: 733730964}
   - {fileID: 54863277}
-  - {fileID: 106066103}
   - {fileID: 1523419480}
   - {fileID: 427975393}
   - {fileID: 1031333692}
