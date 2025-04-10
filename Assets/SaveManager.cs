@@ -132,6 +132,10 @@ public static void SaveGame()
     Debug.Log("Game Data: " + json);
 
     File.WriteAllText(saveFilePath, json);
+
+    if (SceneManager.GetActiveScene().name == "1.1_MAINMENU") return;
+
+    // Proceed with saving...
 }
 
 

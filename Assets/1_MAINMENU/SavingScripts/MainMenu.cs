@@ -58,7 +58,7 @@ private IEnumerator ContinueGameCoroutine()
     }
 
     // Wait a bit before loading
-    yield return new WaitForSeconds(1f);
+    yield return new WaitForSeconds(0.5f);
 
     // Now load scene and wait for completion to fade out
     SceneManager.sceneLoaded += OnSceneLoadedAfterContinue;
@@ -79,18 +79,22 @@ private void OnSceneLoadedAfterContinue(Scene scene, LoadSceneMode mode)
     }
 
     private IEnumerator StartNewGameCoroutine(string sceneName)
+{
+    string currentScene = SceneManager.GetActiveScene().name;
+
+    if (currentScene != "1.1_MAINMENU") // Replace "MainMenu" with your actual menu scene name if different
     {
-        yield return new WaitForSeconds(3f); // Delay before saving
-
         SaveManager.SaveGame();
-        SaveManager.Instance.ShowSavingUI(0f);
-        SaveManager.Instance.SkipNextAutoSavingUI();
-
-        yield return new WaitForSeconds(2f);
-
-        SceneManager.sceneLoaded += OnSceneLoaded;
-        SceneManager.LoadScene(sceneName);
     }
+
+    SaveManager.Instance.ShowSavingUI(0f);
+    SaveManager.Instance.SkipNextAutoSavingUI();
+
+    yield return new WaitForSeconds(2f);
+
+    SceneManager.sceneLoaded += OnSceneLoaded;
+    SceneManager.LoadScene(sceneName);
+}
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {

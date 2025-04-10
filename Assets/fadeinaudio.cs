@@ -1,5 +1,7 @@
 using UnityEngine;
 using System.Collections;
+using UnityEngine.Audio;
+
 
 public class AudioLoopCrossfade : MonoBehaviour
 {
@@ -26,13 +28,17 @@ public class AudioLoopCrossfade : MonoBehaviour
         StartCoroutine(LoopWithCrossfade());
     }
 
-    void SetupSource(AudioSource source)
-    {
-        source.clip = clip;
-        source.loop = false; // Manual looping for crossfade
-        source.playOnAwake = false;
-        source.volume = 1f;
-    }
+    [SerializeField] private AudioMixerGroup gameSoundsMixerGroup; // Drag this in the Inspector
+
+void SetupSource(AudioSource source)
+{
+    source.clip = clip;
+    source.loop = false; // Manual looping for crossfade
+    source.playOnAwake = false;
+    source.volume = 1f;
+
+    source.outputAudioMixerGroup = gameSoundsMixerGroup; // Assign to GameSounds mixer group
+}
 
     IEnumerator FadeIn(AudioSource source)
     {
