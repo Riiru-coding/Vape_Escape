@@ -2,11 +2,11 @@ using UnityEngine;
 using System.Collections;
 using UnityEngine.Audio;
 
-
 public class AudioLoopCrossfade : MonoBehaviour
 {
-    public AudioClip clip;
-    public float fadeDuration = 2.0f;
+    [SerializeField] private AudioClip clip;
+    [SerializeField] private float fadeDuration = 2.0f;
+    [SerializeField] private AudioMixerGroup gameSoundsMixerGroup; // Drag this in the Inspector
 
     private AudioSource sourceA;
     private AudioSource sourceB;
@@ -28,19 +28,16 @@ public class AudioLoopCrossfade : MonoBehaviour
         StartCoroutine(LoopWithCrossfade());
     }
 
-    [SerializeField] private AudioMixerGroup gameSoundsMixerGroup; // Drag this in the Inspector
+    private void SetupSource(AudioSource source)
+    {
+        source.clip = clip;
+        source.loop = false; // Manual looping for crossfade
+        source.playOnAwake = false;
+        source.volume = 1f;
+        source.outputAudioMixerGroup = gameSoundsMixerGroup;
+    }
 
-void SetupSource(AudioSource source)
-{
-    source.clip = clip;
-    source.loop = false; // Manual looping for crossfade
-    source.playOnAwake = false;
-    source.volume = 1f;
-
-    source.outputAudioMixerGroup = gameSoundsMixerGroup; // Assign to GameSounds mixer group
-}
-
-    IEnumerator FadeIn(AudioSource source)
+    private IEnumerator FadeIn(AudioSource source)
     {
         float t = 0f;
         while (t < fadeDuration)
@@ -51,17 +48,15 @@ void SetupSource(AudioSource source)
         }
     }
 
-    IEnumerator LoopWithCrossfade()
+    private IEnumerator LoopWithCrossfade()
     {
         while (true)
         {
             AudioSource current = isPlayingA ? sourceA : sourceB;
             AudioSource next = isPlayingA ? sourceB : sourceA;
 
-            // Wait until it's time to crossfade
             yield return new WaitForSeconds(current.clip.length - fadeDuration);
 
-            // Prepare next source
             next.volume = 0f;
             next.Play();
 
@@ -78,5 +73,27 @@ void SetupSource(AudioSource source)
             current.Stop();
             isPlayingA = !isPlayingA;
         }
+    }
+
+    // ✅ Call this method from a custom event to change the audio
+    public void RestartWithNewClip(AudioClip newClip)
+    {
+        // Stop all current audio
+        if (sourceA != null) sourceA.Stop();
+        if (sourceB != null) sourceB.Stop();
+
+        // Assign new clip and reconfigure sources
+        clip = newClip;
+        SetupSource(sourceA);
+        SetupSource(sourceB);
+
+        // Restart playback with crossfade
+        isPlayingA = true;
+        sourceA.volume = 0f;
+        sourceA.Play();
+        StartCoroutine(FadeIn(sourceA));
+        StartCoroutine(LoopWithCrossfade());
+
+        Debug.Log("AudioLoopCrossfade: Restarted with new clip.");
     }
 }

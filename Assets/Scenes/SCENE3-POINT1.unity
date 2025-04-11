@@ -10543,6 +10543,7 @@ GameObject:
   - component: {fileID: 993294141}
   - component: {fileID: 993294140}
   - component: {fileID: 993294139}
+  - component: {fileID: 993294143}
   m_Layer: 0
   m_Name: FollowCamera
   m_TagString: Untagged
@@ -10641,6 +10642,14 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -180, z: 0}
+--- !u!81 &993294143
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 993294138}
+  m_Enabled: 1
 --- !u!1 &1013038710
 GameObject:
   m_ObjectHideFlags: 0
