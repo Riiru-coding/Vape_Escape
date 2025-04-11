@@ -4,53 +4,41 @@ using UnityEngine.UI;
 
 public class AudioManager : MonoBehaviour
 {
-    public AudioMixer audioMixer;  // Reference to the Audio Mixer
-    public Image muteButtonImage;  // Reference to the Image component (UI button)
-    public Sprite soundOnSprite;   // Sprite for sound on
-    public Sprite soundOffSprite;  // Sprite for sound off
+    [Header("Audio")]
+    public AudioMixer audioMixer;
+    public string volumeParameter = "MasterVolume";
+    private bool isMuted = false;
 
-    private bool isMuted = false;  // Tracks if muted or not
+    [Header("UI")]
+    public Image muteButtonImage;
+    public Sprite soundOnSprite;
+    public Sprite soundOffSprite;
 
-    void Start()
+    private const float mutedVolume = -80f;
+    private const float normalVolume = 0f;
+
+    private void Start()
     {
-        // Initialize audio state on start
-        UpdateAudioState();
+        // Initialize mute state from saved preference or default to unmuted
+        isMuted = PlayerPrefs.GetInt("Muted", 0) == 1;
+        ApplyMuteState();
     }
 
-    // This method toggles the mute state
     public void ToggleMute()
     {
         isMuted = !isMuted;
-        UpdateAudioState();
+        ApplyMuteState();
+        PlayerPrefs.SetInt("Muted", isMuted ? 1 : 0); // Save preference
     }
 
-    // This method updates the audio and button sprite based on mute state
-    private void UpdateAudioState()
+    private void ApplyMuteState()
     {
-        if (isMuted)
-        {
-            // Mute GameSounds volume
-            audioMixer.SetFloat("GameSounds", -80f);  // Mute
-            muteButtonImage.sprite = soundOffSprite;  // Change sprite to 'muted'
-        }
-        else
-        {
-            // Restore volume to normal
-            audioMixer.SetFloat("GameSounds", 0f);    // Unmute
-            muteButtonImage.sprite = soundOnSprite;   // Change sprite to 'sound on'
-        }
+        audioMixer.SetFloat(volumeParameter, isMuted ? mutedVolume : normalVolume);
+        muteButtonImage.sprite = isMuted ? soundOffSprite : soundOnSprite;
     }
 
-    // This method returns the current mute state
     public bool IsMuted()
     {
         return isMuted;
-    }
-
-    // This method sets the mute state directly (for use when resuming the game)
-    public void SetMuteState(bool muted)
-    {
-        isMuted = muted;
-        UpdateAudioState();
     }
 }

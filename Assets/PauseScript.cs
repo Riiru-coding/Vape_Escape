@@ -1,16 +1,25 @@
 using UnityEngine;
+using UnityEngine.Audio;
 
 public class PauseManager : MonoBehaviour
 {
     public GameObject pauseMenuUI;
-    public AudioManager audioManager;  // Reference to AudioManager
-
+    public AudioMixer audioMixer;
+    public string volumeParameter = "GameSounds";
     private bool isPaused = false;
-    private bool muteStateBeforePause = false; // Track the mute state before pause
+
+    private AudioManager audioManager; // Reference to the AudioManager
+
+    private const float mutedVolume = -80f;
+    private const float normalVolume = 0f;
+
+    void Start()
+    {
+        audioManager = FindFirstObjectByType<AudioManager>();
+    }
 
     void Update()
     {
-        // Optional: Press Escape to toggle pause
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             TogglePause();
@@ -23,19 +32,13 @@ public class PauseManager : MonoBehaviour
 
         if (isPaused)
         {
-            Time.timeScale = 0f; // Pause the game
+            Time.timeScale = 0f;
             pauseMenuUI.SetActive(true);
-
-            // Track current mute state before pausing
-            muteStateBeforePause = audioManager.IsMuted();
+            // Don't change audio, just pause gameplay
         }
         else
         {
-            Time.timeScale = 1f; // Resume the game
-            pauseMenuUI.SetActive(false);
-
-            // Ensure the audio stays in the same state (respect mute state)
-            audioManager.SetMuteState(muteStateBeforePause);
+            ResumeGame();
         }
     }
 
@@ -45,13 +48,15 @@ public class PauseManager : MonoBehaviour
         Time.timeScale = 1f;
         pauseMenuUI.SetActive(false);
 
-        // Ensure the audio stays in the same state (respect mute state)
-        audioManager.SetMuteState(muteStateBeforePause);
+        // Only unmute if the game wasn't manually muted
+        if (audioManager != null && !audioManager.IsMuted())
+        {
+            audioMixer.SetFloat(volumeParameter, normalVolume);
+        }
     }
 
     public void QuitGame()
     {
-        // Application.Quit only works in a built game
         Debug.Log("Quitting Game...");
         Application.Quit();
     }

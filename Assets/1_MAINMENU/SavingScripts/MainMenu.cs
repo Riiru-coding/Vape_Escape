@@ -14,7 +14,7 @@ public class MainMenu : MonoBehaviour
         // Always show the Continue button, but make it interactable only if a save exists
         continueButton.SetActive(true);
 
-        if (SaveManager.SaveExists())
+        if (SaveManager.SaveExists() || PlayerPrefs.HasKey("LastSceneIndex"))
         {
             Debug.Log("Save exists. Enabling Continue button.");
             continueButton.GetComponent<Button>().interactable = true;
@@ -63,6 +63,16 @@ private IEnumerator ContinueGameCoroutine()
     // Now load scene and wait for completion to fade out
     SceneManager.sceneLoaded += OnSceneLoadedAfterContinue;
     SaveManager.LoadLastScene();
+
+    if (PlayerPrefs.HasKey("LastSceneIndex"))
+    {
+        int index = PlayerPrefs.GetInt("LastSceneIndex");
+        SceneManager.LoadScene(index);
+    }
+    else
+    {
+        SaveManager.LoadLastScene();
+    }
 }
 
 private void OnSceneLoadedAfterContinue(Scene scene, LoadSceneMode mode)
