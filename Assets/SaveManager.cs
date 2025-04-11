@@ -87,7 +87,7 @@ public CanvasGroup GetCanvasGroup()
         }
 
         savingUIInstance.SetActive(true);
-        canvasGroup.alpha = 1; // immediate fade in (or handle fade separately)
+        //canvasGroup.alpha = 1; // immediate fade in (or handle fade separately)
         StartCoroutine(DelayedShowAndFade(delay));
     }
 }
@@ -222,4 +222,36 @@ public class SaveData
 {
     public string lastScene;
 }
+
+public IEnumerator FadeInSavingUI(float fadeDuration = 1f)
+{
+    if (savingUIPrefab == null) yield break;
+
+    if (savingUIInstance == null)
+    {
+        savingUIInstance = Instantiate(savingUIPrefab);
+        DontDestroyOnLoad(savingUIInstance);
+        canvasGroup = savingUIInstance.GetComponent<CanvasGroup>();
+        if (canvasGroup == null)
+        {
+            canvasGroup = savingUIInstance.AddComponent<CanvasGroup>();
+        }
+    }
+
+    savingUIInstance.SetActive(true);
+    canvasGroup.alpha = 0f;
+
+    float t = 0;
+    while (t < fadeDuration)
+    {
+        t += Time.deltaTime;
+        canvasGroup.alpha = Mathf.Lerp(0f, 1f, t / fadeDuration);
+        yield return null;
+    }
+
+    canvasGroup.alpha = 1f;
 }
+
+
+}
+

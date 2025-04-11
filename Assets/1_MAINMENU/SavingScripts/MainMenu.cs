@@ -115,7 +115,7 @@ private void OnSceneLoadedAfterContinue(Scene scene, LoadSceneMode mode)
         SaveManager.SaveGame();
     }
 
-    SaveManager.Instance.ShowSavingUI(0f);
+    yield return StartCoroutine(SaveManager.Instance.FadeInSavingUI());
     SaveManager.Instance.SkipNextAutoSavingUI();
 
     yield return new WaitForSeconds(2f);
