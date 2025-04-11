@@ -6479,7 +6479,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 7.800049, y: 62.7}
+  m_AnchoredPosition: {x: 7.800049, y: 28.96}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!95 &221454305
@@ -6524,9 +6524,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Don't you think you're being a little too harsh?\LIt must be hard not
-    to know anything that \ncould help you quit smoking. Why don't you try \nthe
-    mini-game to guide you on the right path?"
+  m_text: "Don't you think you're being a little too harsh?\LPlay the mini-game to
+    guide you!"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 532056fdc33e828488b58bc47e9138ac, type: 2}
   m_sharedMaterial: {fileID: 8379053157469690061, guid: 532056fdc33e828488b58bc47e9138ac, type: 2}
@@ -6565,7 +6564,7 @@ MonoBehaviour:
   m_textAlignment: 65535
   m_characterSpacing: -9.2
   m_wordSpacing: 0
-  m_lineSpacing: 0
+  m_lineSpacing: 22.28
   m_lineSpacingMax: 0
   m_paragraphSpacing: 14.7
   m_charWidthMaxAdj: 0
@@ -8304,6 +8303,8 @@ PlayableDirector:
     value: {fileID: 1142096919}
   - key: {fileID: -7438358880931747140, guid: b5b53dea74ae7fb4da8f1fea3a91621a, type: 2}
     value: {fileID: 221454305}
+  - key: {fileID: -1212833118715094399, guid: b5b53dea74ae7fb4da8f1fea3a91621a, type: 2}
+    value: {fileID: 0}
   m_ExposedReferences:
     m_References: []
 --- !u!114 &289212983
@@ -8900,7 +8901,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 7.800049, y: 131.8}
+  m_AnchoredPosition: {x: 7.800049, y: 65.97}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!95 &310393883
@@ -8945,10 +8946,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "You might think it\u2019s the right choice, \nbut it\u2019s still not
-    a good solution. \nWhile some people use vaping to quit smoking, \nmany end up
-    using both regular cigarettes and \ne-cigarettes. Both still contain nicotine,
-    \nwhich isn\u2019t good for your health."
+  m_text: "Vaping is not better than cigarettes. \nWhile some people use it to quit
+    \nsmoking, many end up using both."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 532056fdc33e828488b58bc47e9138ac, type: 2}
   m_sharedMaterial: {fileID: 8379053157469690061, guid: 532056fdc33e828488b58bc47e9138ac, type: 2}
@@ -8975,8 +8974,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 45.24
-  m_fontSizeBase: 45.24
+  m_fontSize: 53
+  m_fontSizeBase: 53
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -14089,7 +14088,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 6.699951, y: 230.1}
+  m_AnchoredPosition: {x: 6.699951, y: 179.2}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!95 &579189804
@@ -15423,7 +15422,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 7.8, y: 32.05}
+  m_AnchoredPosition: {x: 7.8, y: 28.13}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &635426209
@@ -15446,8 +15445,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Try to be more gentle with your words. \nA polite approach might help
-    your dad \nlisten to you better."
+  m_text: "Try to be more gentle with your words. \nBeing polite will make your dad
+    listen."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 532056fdc33e828488b58bc47e9138ac, type: 2}
   m_sharedMaterial: {fileID: 8379053157469690061, guid: 532056fdc33e828488b58bc47e9138ac, type: 2}
@@ -15474,8 +15473,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 48.9
-  m_fontSizeBase: 48.9
+  m_fontSize: 53.15
+  m_fontSizeBase: 53.15
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -15488,7 +15487,7 @@ MonoBehaviour:
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
-  m_paragraphSpacing: 0
+  m_paragraphSpacing: 20.58
   m_charWidthMaxAdj: 0
   m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
@@ -48007,7 +48006,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -569.9, y: 110.8}
+  m_AnchoredPosition: {x: -569.9, y: 35.8}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!95 &1954931369
@@ -48052,10 +48051,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Vaping might seem like an option, but it\u2019s not \nthe ultimate solution.
-    While some use it to quit \nsmoking, others end up using both regular \ncigarettes
-    and e-cigarettes, which both contain \nnicotine. The best choice is to quit smoking
-    for good. \nAfter all, it\u2019s the healthiest option!\n"
+  m_text: "Both vapes and cigarettes contains nicotine,\na highly addictive substance
+    that causes \nlong term health problems"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 532056fdc33e828488b58bc47e9138ac, type: 2}
   m_sharedMaterial: {fileID: 8379053157469690061, guid: 532056fdc33e828488b58bc47e9138ac, type: 2}
@@ -48082,8 +48079,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 41.84
-  m_fontSizeBase: 41.84
+  m_fontSize: 47.49
+  m_fontSizeBase: 47.49
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -48881,7 +48878,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 7.800049, y: 62.7}
+  m_AnchoredPosition: {x: 7.800049, y: 189.91}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!95 &1979071820
@@ -48926,10 +48923,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Search the scene and find the smoking related objects! \nTap on the items
-    hidden in the picture to gather them.\nOnce you collect an item, a short trivia
-    or explanation \nwill pop up, revealing its harmful effects and \nwhy it\u2019s
-    dangerous. "
+  m_text: "\nSearch the scene and find 3 alternatives \nfor smoking rather than vapes:\n\nGums\nPatches\nLozenges"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 532056fdc33e828488b58bc47e9138ac, type: 2}
   m_sharedMaterial: {fileID: 8379053157469690061, guid: 532056fdc33e828488b58bc47e9138ac, type: 2}
@@ -48956,8 +48950,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 40.72
-  m_fontSizeBase: 40.72
+  m_fontSize: 47
+  m_fontSizeBase: 47
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -49705,7 +49699,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 6.699951, y: 180.2}
+  m_AnchoredPosition: {x: 6.699951, y: 256.3}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!95 &2027481985

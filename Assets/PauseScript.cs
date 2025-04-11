@@ -18,28 +18,25 @@ public class PauseManager : MonoBehaviour
         audioManager = FindFirstObjectByType<AudioManager>();
     }
 
-    void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.Escape))
-        {
-            TogglePause();
-        }
-    }
-
     public void TogglePause()
     {
         isPaused = !isPaused;
 
         if (isPaused)
         {
-            Time.timeScale = 0f;
-            pauseMenuUI.SetActive(true);
-            // Don't change audio, just pause gameplay
+            PauseGame();
         }
         else
         {
             ResumeGame();
         }
+    }
+
+    public void PauseGame()
+    {
+        isPaused = true;
+        Time.timeScale = 0f;
+        pauseMenuUI.SetActive(true);
     }
 
     public void ResumeGame()
@@ -48,7 +45,6 @@ public class PauseManager : MonoBehaviour
         Time.timeScale = 1f;
         pauseMenuUI.SetActive(false);
 
-        // Only unmute if the game wasn't manually muted
         if (audioManager != null && !audioManager.IsMuted())
         {
             audioMixer.SetFloat(volumeParameter, normalVolume);
@@ -59,5 +55,22 @@ public class PauseManager : MonoBehaviour
     {
         Debug.Log("Quitting Game...");
         Application.Quit();
+    }
+
+    void OnApplicationFocus(bool hasFocus)
+    {
+        if (!hasFocus && !isPaused)
+        {
+            PauseGame(); // Automatically pause when losing focus
+        }
+    }
+
+    // Optional: Also pause when minimized or app is paused on mobile
+    void OnApplicationPause(bool pauseStatus)
+    {
+        if (pauseStatus && !isPaused)
+        {
+            PauseGame();
+        }
     }
 }
