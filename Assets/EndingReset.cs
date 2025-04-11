@@ -1,16 +1,26 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
-public class EndingReset : MonoBehaviour
+public class SceneDelayLoader : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [SerializeField] private string sceneToLoad = "1.1_MAINMENU"; // Replace with your scene name
+
+    private void Start()
     {
-        
+        StartCoroutine(LoadSceneAfterDelay(46f));
     }
 
-    // Update is called once per frame
-    void Update()
+    private System.Collections.IEnumerator LoadSceneAfterDelay(float delay)
     {
-        
+        yield return new WaitForSeconds(delay);
+
+        // Load the new scene
+        SceneManager.LoadScene(sceneToLoad);
+
+        // Clear save data
+        PlayerPrefs.DeleteAll();
+        PlayerPrefs.Save();
+
+        Debug.Log("Scene loaded and save data deleted.");
     }
 }

@@ -26,6 +26,24 @@ public class MainMenu : MonoBehaviour
         }
     }
 
+public void RefreshContinueButtonState()
+{
+    Debug.Log("Refreshing Continue button state...");
+
+    if (continueButton != null)
+    {
+        if (SaveManager.SaveExists() || PlayerPrefs.HasKey("LastSceneIndex"))
+        {
+            Debug.Log("Save exists. Enabling Continue button.");
+            continueButton.GetComponent<Button>().interactable = true;
+        }
+        else
+        {
+            Debug.Log("No save found. Disabling Continue button.");
+            continueButton.GetComponent<Button>().interactable = false;
+        }
+    }
+}
  public void OnContinue()
 {
     StartCoroutine(ContinueGameCoroutine());
