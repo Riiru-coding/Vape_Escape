@@ -674,6 +674,12 @@ namespace Unity.VisualScripting.Generated.Aot
 	// DraggableMCHand.op_Implicit
 	// DraggableMCHand.op_Equality
 	// DraggableMCHand.op_Inequality
+	// AllowClickThroughUI.op_Implicit
+	// AllowClickThroughUI.op_Equality
+	// AllowClickThroughUI.op_Inequality
+	// TypewriterEffect.op_Implicit
+	// TypewriterEffect.op_Equality
+	// TypewriterEffect.op_Inequality
 	// SoundToggleButton.op_Implicit
 	// SoundToggleButton.op_Equality
 	// SoundToggleButton.op_Inequality
@@ -1254,9 +1260,9 @@ namespace Unity.VisualScripting.Generated.Aot
 	// TMPro.TextMeshProUGUI.enabled
 	// UnityEngine.BoxCollider.enabled
 	// UnityEngine.EventSystems.EventSystem.enabled
-	// AudioLoopCrossfade.enabled
 	// UnityEngine.Component.GetComponent
 	// UnityEngine.Animator.enabled
+	// AudioLoopCrossfade.enabled
 	// Unity.VisualScripting.ScriptMachine.enabled
 	// UnityEngine.SceneManagement.SceneManager.LoadScene
 	// --------------- Scene Stubs
@@ -8995,6 +9001,76 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// AllowClickThroughUI.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void AllowClickThroughUI_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// AllowClickThroughUI.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void AllowClickThroughUI_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// AllowClickThroughUI.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void AllowClickThroughUI_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TypewriterEffect.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TypewriterEffect_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TypewriterEffect.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TypewriterEffect_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TypewriterEffect.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TypewriterEffect_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// SoundToggleButton.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void SoundToggleButton_op_Implicit()
@@ -15741,18 +15817,6 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.SetValue(default(global::UnityEngine.Behaviour), default(bool));
 		}
 		
-		// AudioLoopCrossfade.enabled
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void AudioLoopCrossfade_enabled()
-		{
-			global::UnityEngine.Behaviour target = default(global::UnityEngine.Behaviour);
-			bool accessor = target.enabled;
-			target.enabled = default(bool);
-			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Behaviour, bool> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Behaviour, bool>(default(global::System.Reflection.PropertyInfo));
-			optimized.GetValue(default(global::UnityEngine.Behaviour));
-			optimized.SetValue(default(global::UnityEngine.Behaviour), default(bool));
-		}
-		
 		// UnityEngine.Component.GetComponent
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Component_GetComponent()
@@ -15768,6 +15832,18 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.Animator.enabled
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Animator_enabled()
+		{
+			global::UnityEngine.Behaviour target = default(global::UnityEngine.Behaviour);
+			bool accessor = target.enabled;
+			target.enabled = default(bool);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Behaviour, bool> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Behaviour, bool>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Behaviour));
+			optimized.SetValue(default(global::UnityEngine.Behaviour), default(bool));
+		}
+		
+		// AudioLoopCrossfade.enabled
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void AudioLoopCrossfade_enabled()
 		{
 			global::UnityEngine.Behaviour target = default(global::UnityEngine.Behaviour);
 			bool accessor = target.enabled;

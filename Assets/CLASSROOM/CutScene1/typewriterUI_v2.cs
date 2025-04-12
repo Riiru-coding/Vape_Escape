@@ -25,6 +25,10 @@ public class typewriterUI_v2 : MonoBehaviour
     [Header("Audio")]
     [SerializeField] private AudioSource typingAudio;
 
+    [Header("Raycast Settings")]
+    [Tooltip("Disable raycast blocking on this object (useful to let clicks pass through)")]
+    [SerializeField] private bool allowClickThrough = false;
+
     private bool isTyping = false;
 
     void Awake()
@@ -34,6 +38,8 @@ public class typewriterUI_v2 : MonoBehaviour
 
         if (tmpProText != null)
             writer = tmpProText.text;
+
+        ApplyRaycastSettings();
     }
 
     void Start()
@@ -47,7 +53,7 @@ public class typewriterUI_v2 : MonoBehaviour
 
     void Update()
     {
-        if (isTyping && Input.GetMouseButtonDown(0)) // or Input.touchCount > 0 for mobile
+        if (isTyping && Input.GetMouseButtonDown(0))
         {
             FinishTyping();
         }
@@ -186,5 +192,27 @@ public class typewriterUI_v2 : MonoBehaviour
 
         StopTypingAudio();
         isTyping = false;
+    }
+
+    private void ApplyRaycastSettings()
+    {
+        // If the object should allow clicks through, disable raycast components
+        if (allowClickThrough)
+        {
+            // Disable raycast targets on Images
+            foreach (var image in GetComponentsInChildren<Image>())
+                image.raycastTarget = false;
+
+            // Disable raycast targets on TMP_Text and Text
+            foreach (var tmp in GetComponentsInChildren<TMP_Text>())
+                tmp.raycastTarget = false;
+            foreach (var txt in GetComponentsInChildren<Text>())
+                txt.raycastTarget = false;
+
+            // Also disable GraphicRaycaster if it exists
+            var gr = GetComponent<GraphicRaycaster>();
+            if (gr != null)
+                gr.enabled = false;
+        }
     }
 }
