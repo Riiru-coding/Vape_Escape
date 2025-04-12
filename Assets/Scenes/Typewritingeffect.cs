@@ -1,75 +1,44 @@
 using System.Collections;
-using UnityEngine;
 using TMPro;
+using UnityEngine;
 
 public class TypewriterEffect : MonoBehaviour
 {
-    [SerializeField] TMP_Text tmpText;  // Reference to the TMP_Text component
-    [SerializeField] float typingSpeed = 0.1f; // Time between characters
+    [Header("Typing Settings")]
+    public float typeDelay = 0.05f;
 
-    [Header("Audio")]
-    [SerializeField] AudioSource typingAudio; // Typing sound effect
+    private TextMeshProUGUI textMesh;
+    private string fullText;
+    private Coroutine typingCoroutine;
 
-    private string fullText; // The full text to type
-    private bool isTyping = false;
-
-    void Start()
+    void Awake()
     {
-        if (tmpText != null)
-        {
-            // Store the full text from the TMP_Text component
-            fullText = tmpText.text;
-
-            // Clear the text initially (so it can type out)
-            tmpText.text = "";
-
-            // Start the typing effect
-            StartCoroutine(TypeWriterEffectCoroutine());
-        }
+        textMesh = GetComponent<TextMeshProUGUI>();
+        fullText = textMesh.text; // ✅ Grab the existing text
     }
 
-    private IEnumerator TypeWriterEffectCoroutine()
+    void OnEnable()
     {
-        if (typingAudio != null)
-            typingAudio.Play(); // Start typing sound effect
-
-        foreach (char c in fullText)
-        {
-            if (!isTyping)
-                yield break;
-
-            tmpText.text += c; // Add character to TMP_Text
-
-            // Wait for the next character
-            yield return new WaitForSeconds(typingSpeed);
-        }
-
-        // Stop typing sound effect after typing is done
-        if (typingAudio != null && typingAudio.isPlaying)
-            typingAudio.Stop();
-    }
-
-    public void FinishTyping()
-    {
-        // Instant text display and stop audio
-        tmpText.text = fullText;
-        if (typingAudio != null && typingAudio.isPlaying)
-            typingAudio.Stop();
+        StartTyping();
     }
 
     public void StartTyping()
     {
-        // Start the typing effect if not already typing
-        if (!isTyping)
+        if (typingCoroutine != null)
         {
-            isTyping = true;
-            StartCoroutine(TypeWriterEffectCoroutine());
+            StopCoroutine(typingCoroutine);
         }
+
+        typingCoroutine = StartCoroutine(TypeText());
     }
 
-    private void OnEnable()
+    private IEnumerator TypeText()
     {
-        // Ensure the typing effect starts when enabled
-        StartTyping();
+        textMesh.text = ""; // Clear the text first
+        foreach (char c in fullText)
+        {
+            textMesh.text += c;
+            yield return new WaitForSeconds(typeDelay);
+        }
     }
 }

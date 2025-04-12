@@ -1689,9 +1689,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 267ccb176d0301f4fbc502c3f871fc2f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  tmpText: {fileID: 461917556}
-  typingSpeed: 0.01
-  typingAudio: {fileID: 0}
+  typeDelay: 0.01
 --- !u!1 &467954628
 GameObject:
   m_ObjectHideFlags: 0
@@ -2108,9 +2106,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 267ccb176d0301f4fbc502c3f871fc2f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  tmpText: {fileID: 502959262}
-  typingSpeed: 0.01
-  typingAudio: {fileID: 0}
+  typeDelay: 0.01
 --- !u!4 &505837904 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 9123b589d0ed17f459044008c7ffb743, type: 3}
@@ -2943,9 +2939,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 267ccb176d0301f4fbc502c3f871fc2f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  tmpText: {fileID: 671350750}
-  typingSpeed: 0.01
-  typingAudio: {fileID: 0}
+  typeDelay: 0.01
 --- !u!1 &720923647
 GameObject:
   m_ObjectHideFlags: 0
@@ -3438,7 +3432,7 @@ PlayableDirector:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 834296090}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 3
   m_PlayableAsset: {fileID: 11400000, guid: 41c67169c84ada743b984df6ecd34502, type: 2}
   m_InitialState: 0
@@ -4477,9 +4471,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 267ccb176d0301f4fbc502c3f871fc2f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  tmpText: {fileID: 1075849934}
-  typingSpeed: 0.01
-  typingAudio: {fileID: 0}
+  typeDelay: 0.01
 --- !u!1 &1082306343
 GameObject:
   m_ObjectHideFlags: 0
@@ -7627,9 +7619,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 267ccb176d0301f4fbc502c3f871fc2f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  tmpText: {fileID: 1487097242}
-  typingSpeed: 0.01
-  typingAudio: {fileID: 0}
+  typeDelay: 0.01
 --- !u!1 &1544837000
 GameObject:
   m_ObjectHideFlags: 0
@@ -9086,7 +9076,6 @@ GameObject:
   - component: {fileID: 2002325269}
   - component: {fileID: 2002325268}
   - component: {fileID: 2002325267}
-  - component: {fileID: 2002325266}
   - component: {fileID: 2002325271}
   - component: {fileID: 2002325270}
   m_Layer: 2
@@ -9096,30 +9085,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 0
---- !u!114 &2002325266
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2002325265}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e638305ff24c92843b7c07868236b8ce, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  text: {fileID: 0}
-  tmpProText: {fileID: 2002325267}
-  delayBeforeStart: 0
-  timeBtwChars: 0.01
-  leadingChar: 
-  leadingCharBeforeDelay: 0
-  startOnEnable: 1
-  clearAtStart: 0
-  startOnCollision: 0
-  collisionExitOptions: 0
-  typingAudio: {fileID: 0}
-  allowClickThrough: 1
 --- !u!114 &2002325267
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9272,9 +9237,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 267ccb176d0301f4fbc502c3f871fc2f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  tmpText: {fileID: 2002325267}
-  typingSpeed: 0.01
-  typingAudio: {fileID: 0}
+  typeDelay: 0.01
 --- !u!1 &2062578135
 GameObject:
   m_ObjectHideFlags: 0
@@ -9473,9 +9436,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 267ccb176d0301f4fbc502c3f871fc2f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  tmpText: {fileID: 2062578139}
-  typingSpeed: 0.01
-  typingAudio: {fileID: 0}
+  typeDelay: 0.01
 --- !u!1 &2081782339
 GameObject:
   m_ObjectHideFlags: 0

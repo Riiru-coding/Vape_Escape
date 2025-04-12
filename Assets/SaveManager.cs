@@ -50,23 +50,24 @@ public CanvasGroup GetCanvasGroup()
     }
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+{
+    // Always skip saving if this is scene index 0
+    if (scene.buildIndex == 0)
     {
-        if (scene.buildIndex == 0 && !isFirstSceneLoaded)
-        {
-            isFirstSceneLoaded = true;
-            return;
-        }
-
-        SaveGame();
-
-        if (skipNextAutoUI)
-        {
-            skipNextAutoUI = false;
-            return;
-        }
-
-        ShowSavingUI(0f); // Show immediately, no 3s delay
+        return;
     }
+
+    SaveGame();
+
+    if (skipNextAutoUI)
+    {
+        skipNextAutoUI = false;
+        return;
+    }
+
+    ShowSavingUI(0f); // Show immediately, no 3s delay
+}
+
 
     public static SaveManager Instance => instance;
 

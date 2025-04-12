@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.Audio;
+using System.Collections;
 
 public class PauseManager : MonoBehaviour
 {
@@ -34,9 +35,15 @@ public class PauseManager : MonoBehaviour
 
     public void PauseGame()
     {
+        StartCoroutine(DelayedPause());
+    }
+
+    private IEnumerator DelayedPause()
+    {
+        pauseMenuUI.SetActive(true);  // Show UI first
+        yield return new WaitForEndOfFrame(); // Let Unity render at least one frame
+        Time.timeScale = 0f; // THEN pause
         isPaused = true;
-        Time.timeScale = 0f;
-        pauseMenuUI.SetActive(true);
     }
 
     public void ResumeGame()
