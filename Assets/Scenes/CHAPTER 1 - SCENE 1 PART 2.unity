@@ -10161,6 +10161,7 @@ GameObject:
   - component: {fileID: 358610963}
   - component: {fileID: 358610962}
   - component: {fileID: 358610961}
+  - component: {fileID: 358610964}
   m_Layer: 0
   m_Name: EventsScript
   m_TagString: Untagged
@@ -10217,6 +10218,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &358610964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 358610960}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d5d9bf650dc97e468bfff79d6fcf379, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &359365387
 GameObject:
   m_ObjectHideFlags: 0
@@ -16376,51 +16389,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 659353142}
   m_CullTransparentMesh: 1
---- !u!1 &661567635
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 661567637}
-  - component: {fileID: 661567636}
-  m_Layer: 0
-  m_Name: VibrationManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &661567636
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 661567635}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4d5d9bf650dc97e468bfff79d6fcf379, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  vibrationDuration: 500
---- !u!4 &661567637
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 661567635}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &666423760
 GameObject:
   m_ObjectHideFlags: 0
@@ -52530,4 +52498,3 @@ SceneRoots:
   - {fileID: 618482468}
   - {fileID: 1018339107}
   - {fileID: 819614418}
-  - {fileID: 661567637}
