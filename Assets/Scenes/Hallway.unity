@@ -13567,6 +13567,7 @@ GameObject:
   - component: {fileID: 1069711070}
   - component: {fileID: 1069711069}
   - component: {fileID: 1069711073}
+  - component: {fileID: 1069711074}
   m_Layer: 5
   m_Name: ExitClassroomBox
   m_TagString: Untagged
@@ -13717,6 +13718,20 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1069711074
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1069711067}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2d2e41163844ac4c8006d508e443f0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clickSound: {fileID: 8300000, guid: af713bf5c6ee9f445bcb2d2c1036774b, type: 3}
+  volume: 1
 --- !u!1 &1099827745
 GameObject:
   m_ObjectHideFlags: 0

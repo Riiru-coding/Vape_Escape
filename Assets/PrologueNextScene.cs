@@ -11,7 +11,7 @@ public class PrologueNextScene : MonoBehaviour
 
     IEnumerator LoadNextScene()
     {
-        yield return new WaitForSeconds(26f);
+        yield return new WaitForSeconds(25);
 
         // Ensure the next scene index is valid
         int nextSceneIndex = SceneManager.GetActiveScene().buildIndex + 1;
