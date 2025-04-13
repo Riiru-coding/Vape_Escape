@@ -1699,6 +1699,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &52265536
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3593,6 +3594,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &121355426
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3800,6 +3802,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &123546413
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5622,6 +5625,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &197085175
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6099,6 +6103,39 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 202473970}
   m_CullTransparentMesh: 1
+--- !u!1 &205467893
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 205467894}
+  m_Layer: 0
+  m_Name: ChoicesSFX
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &205467894
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 205467893}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 971248512}
+  - {fileID: 294084228}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &209239240
 GameObject:
   m_ObjectHideFlags: 0
@@ -6482,6 +6519,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &225260103
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6848,6 +6886,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &231076906
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7444,6 +7483,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &245246578
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8219,6 +8259,135 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 4
   m_TargetDisplay: 0
+--- !u!1 &294084227
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 294084228}
+  - component: {fileID: 294084229}
+  m_Layer: 0
+  m_Name: Badsfx
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &294084228
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 294084227}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 205467894}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &294084229
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 294084227}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: f95810114e2e57847b9932b1dbd0c408, type: 3}
+  m_Resource: {fileID: 8300000, guid: f95810114e2e57847b9932b1dbd0c408, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 0.2
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &300677965
 GameObject:
   m_ObjectHideFlags: 0
@@ -9782,6 +9951,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &349590265
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10150,6 +10320,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &354637895
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10460,6 +10631,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &355991017
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12181,6 +12353,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!223 &414694859
 Canvas:
   m_ObjectHideFlags: 0
@@ -12388,6 +12561,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!223 &421253679
 Canvas:
   m_ObjectHideFlags: 0
@@ -14416,6 +14590,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &522740693
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22349,6 +22524,135 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 6
   m_TargetDisplay: 0
+--- !u!1 &971248511
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 971248512}
+  - component: {fileID: 971248513}
+  m_Layer: 0
+  m_Name: Goodsfx
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &971248512
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 971248511}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 205467894}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &971248513
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 971248511}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: 7b2490fdf4e7b6349ae85eafd09c0191, type: 3}
+  m_Resource: {fileID: 8300000, guid: 7b2490fdf4e7b6349ae85eafd09c0191, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 0.2
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &973172208
 GameObject:
   m_ObjectHideFlags: 0
@@ -24000,6 +24304,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 0}
+  allowClickThrough: 0
 --- !u!114 &1034110419
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25138,6 +25443,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 0}
+  allowClickThrough: 0
 --- !u!223 &1121187361
 Canvas:
   m_ObjectHideFlags: 0
@@ -25455,6 +25761,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 0}
+  allowClickThrough: 0
 --- !u!114 &1124445255
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27785,6 +28092,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 0}
+  allowClickThrough: 0
 --- !u!114 &1196540637
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28269,6 +28577,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &1214095458
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28951,6 +29260,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &1255627627
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -29457,6 +29767,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &1277498807
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -29664,6 +29975,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &1280709668
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30135,6 +30447,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &1311797135
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30342,6 +30655,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &1325756107
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31409,6 +31723,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &1373105862
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31617,6 +31932,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &1377648921
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32201,6 +32517,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &1406120806
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32409,6 +32726,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &1407243079
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -34297,6 +34615,135 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1523419480}
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+--- !u!1 &1518634053
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1518634055}
+  - component: {fileID: 1518634054}
+  m_Layer: 0
+  m_Name: Popsfx
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &1518634054
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1518634053}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: 1abddff3cbec08146ad74a01002aca08, type: 3}
+  m_Resource: {fileID: 8300000, guid: 1abddff3cbec08146ad74a01002aca08, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &1518634055
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1518634053}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1523419479
 GameObject:
   m_ObjectHideFlags: 0
@@ -34750,6 +35197,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!223 &1542312757
 Canvas:
   m_ObjectHideFlags: 0
@@ -35337,6 +35785,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!223 &1565162413
 Canvas:
   m_ObjectHideFlags: 0
@@ -36544,6 +36993,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &1608188056
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37543,6 +37993,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &1624976529
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -38564,6 +39015,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!223 &1657955023
 Canvas:
   m_ObjectHideFlags: 0
@@ -39265,6 +39717,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &1677274994
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -41516,6 +41969,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &1748966296
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42314,6 +42768,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 0}
+  allowClickThrough: 0
 --- !u!114 &1785973968
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42521,6 +42976,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 0}
+  allowClickThrough: 0
 --- !u!114 &1804232222
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -44644,6 +45100,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 0}
+  allowClickThrough: 0
 --- !u!114 &1882145672
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -46939,6 +47396,7 @@ GameObject:
   - component: {fileID: 2017105068}
   - component: {fileID: 2017105067}
   - component: {fileID: 2017105066}
+  - component: {fileID: 2017105069}
   m_Layer: 0
   m_Name: EventScriptCourt
   m_TagString: Untagged
@@ -46996,6 +47454,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2017105069
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2017105065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d5d9bf650dc97e468bfff79d6fcf379, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &2018473340
 GameObject:
   m_ObjectHideFlags: 0
@@ -48867,6 +49337,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!114 &2120752669
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -49074,6 +49545,7 @@ MonoBehaviour:
   startOnCollision: 0
   collisionExitOptions: 0
   typingAudio: {fileID: 2031970029}
+  allowClickThrough: 0
 --- !u!223 &2122789615
 Canvas:
   m_ObjectHideFlags: 0
@@ -49799,3 +50271,5 @@ SceneRoots:
   - {fileID: 1742664552}
   - {fileID: 318134631}
   - {fileID: 306930019}
+  - {fileID: 205467894}
+  - {fileID: 1518634055}

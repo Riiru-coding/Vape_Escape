@@ -4765,8 +4765,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1086571430}
   serializedVersion: 2
-  m_LocalRotation: {x: -1.2616022e-12, y: 0.99992806, z: 1.4484038e-10, w: 0.011999713}
-  m_LocalPosition: {x: 5.02, y: 0.86, z: -3.93}
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
+  m_LocalPosition: {x: 5.139878, y: 0.74000466, z: -0.24899983}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -8108,6 +8108,7 @@ GameObject:
   - component: {fileID: 1647877505}
   - component: {fileID: 1647877504}
   - component: {fileID: 1647877508}
+  - component: {fileID: 1647877509}
   m_Layer: 5
   m_Name: PromptCabinet
   m_TagString: Untagged
@@ -8258,6 +8259,20 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1647877509
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1647877502}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2d2e41163844ac4c8006d508e443f0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clickSound: {fileID: 8300000, guid: e507f1e09d383da47ade420b6bd15385, type: 3}
+  volume: 0.5
 --- !u!1 &1753385328
 GameObject:
   m_ObjectHideFlags: 0
