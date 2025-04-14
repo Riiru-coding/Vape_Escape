@@ -825,6 +825,7 @@ GameObject:
   - component: {fileID: 196546172}
   - component: {fileID: 196546171}
   - component: {fileID: 196546174}
+  - component: {fileID: 196546175}
   m_Layer: 5
   m_Name: triggerline2
   m_TagString: Untagged
@@ -858,7 +859,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 196546169}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e638305ff24c92843b7c07868236b8ce, type: 3}
   m_Name: 
@@ -996,6 +997,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &196546175
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 196546169}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 267ccb176d0301f4fbc502c3f871fc2f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  typeDelay: 0.01
 --- !u!1 &214972098
 GameObject:
   m_ObjectHideFlags: 0
@@ -8285,6 +8299,7 @@ GameObject:
   - component: {fileID: 1753385332}
   - component: {fileID: 1753385331}
   - component: {fileID: 1753385330}
+  - component: {fileID: 1753385333}
   m_Layer: 5
   m_Name: triggerline1
   m_TagString: Untagged
@@ -8318,7 +8333,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1753385328}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e638305ff24c92843b7c07868236b8ce, type: 3}
   m_Name: 
@@ -8434,6 +8449,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1753385328}
   m_CullTransparentMesh: 1
+--- !u!114 &1753385333
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1753385328}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 267ccb176d0301f4fbc502c3f871fc2f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  typeDelay: 0.01
 --- !u!1 &1764444510
 GameObject:
   m_ObjectHideFlags: 0
