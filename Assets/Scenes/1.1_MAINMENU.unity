@@ -776,8 +776,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   clip: {fileID: 8300000, guid: da83696c4d9261a4fa7aaf730e1c65ae, type: 3}
-  fadeDuration: 7
-  gameSoundsMixerGroup: {fileID: 0}
+  fadeDuration: 3
+  gameSoundsMixerGroup: {fileID: 2986212290571452978, guid: b47faae0a41512743942fff3fe320cf5, type: 2}
 --- !u!82 &151379197
 AudioSource:
   m_ObjectHideFlags: 0
@@ -785,9 +785,9 @@ AudioSource:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 151379195}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 2986212290571452978, guid: b47faae0a41512743942fff3fe320cf5, type: 2}
   m_audioClip: {fileID: 8300000, guid: da83696c4d9261a4fa7aaf730e1c65ae, type: 3}
   m_Resource: {fileID: 8300000, guid: da83696c4d9261a4fa7aaf730e1c65ae, type: 3}
   m_PlayOnAwake: 1

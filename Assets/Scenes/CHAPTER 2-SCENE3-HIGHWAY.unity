@@ -4696,7 +4696,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1b501d58700a2314ab4515291feae682, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  targetFrameRate: 50
 --- !u!4 &339660863
 Transform:
   m_ObjectHideFlags: 0
@@ -5060,7 +5059,7 @@ AudioSource:
   m_GameObject: {fileID: 479130982}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 2986212290571452978, guid: b47faae0a41512743942fff3fe320cf5, type: 2}
   m_audioClip: {fileID: 8300000, guid: 7b2490fdf4e7b6349ae85eafd09c0191, type: 3}
   m_Resource: {fileID: 8300000, guid: 7b2490fdf4e7b6349ae85eafd09c0191, type: 3}
   m_PlayOnAwake: 0
@@ -5912,7 +5911,7 @@ AudioSource:
   m_GameObject: {fileID: 546041124}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 2986212290571452978, guid: b47faae0a41512743942fff3fe320cf5, type: 2}
   m_audioClip: {fileID: 8300000, guid: 1abddff3cbec08146ad74a01002aca08, type: 3}
   m_Resource: {fileID: 8300000, guid: 1abddff3cbec08146ad74a01002aca08, type: 3}
   m_PlayOnAwake: 0
@@ -11637,6 +11636,7 @@ GameObject:
   - component: {fileID: 993294141}
   - component: {fileID: 993294140}
   - component: {fileID: 993294139}
+  - component: {fileID: 993294143}
   m_Layer: 0
   m_Name: FollowCamera
   m_TagString: Untagged
@@ -11735,6 +11735,14 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -180, z: 0}
+--- !u!81 &993294143
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 993294138}
+  m_Enabled: 1
 --- !u!1 &1017786238
 GameObject:
   m_ObjectHideFlags: 0
@@ -21815,7 +21823,7 @@ AudioSource:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1954937927}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 2986212290571452978, guid: b47faae0a41512743942fff3fe320cf5, type: 2}
   m_audioClip: {fileID: 8300000, guid: a7894791214472e4596ad96fc0e81e68, type: 3}
@@ -23441,7 +23449,7 @@ AudioSource:
   m_GameObject: {fileID: 2144484708}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 2986212290571452978, guid: b47faae0a41512743942fff3fe320cf5, type: 2}
   m_audioClip: {fileID: 8300000, guid: f95810114e2e57847b9932b1dbd0c408, type: 3}
   m_Resource: {fileID: 8300000, guid: f95810114e2e57847b9932b1dbd0c408, type: 3}
   m_PlayOnAwake: 0
