@@ -38,13 +38,13 @@ public class PauseManager : MonoBehaviour
         StartCoroutine(DelayedPause());
     }
 
-   private IEnumerator DelayedPause()
-{
-    pauseMenuUI.SetActive(true); // Show UI first
-    yield return new WaitForSecondsRealtime(0.10f); // Wait a short time not affected by Time.timeScale
-    Time.timeScale = 0f; // THEN pause
-    isPaused = true;
-}
+    private IEnumerator DelayedPause()
+    {
+        pauseMenuUI.SetActive(true); // Show UI first
+        yield return new WaitForSecondsRealtime(0.10f); // Wait a short time not affected by Time.timeScale
+        Time.timeScale = 0f; // THEN pause
+        isPaused = true;
+    }
 
     public void ResumeGame()
     {
@@ -62,15 +62,5 @@ public class PauseManager : MonoBehaviour
     {
         Debug.Log("Quitting Game...");
         Application.Quit();
-    }
-
-
-    // Optional: Also pause when minimized or app is paused on mobile
-    void OnApplicationPause(bool pauseStatus)
-    {
-        if (pauseStatus && !isPaused)
-        {
-            PauseGame();
-        }
     }
 }
